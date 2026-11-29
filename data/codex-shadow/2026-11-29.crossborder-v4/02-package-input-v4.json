@@ -1,0 +1,188 @@
+{
+  "format_version": "v2",
+  "date": "2026-11-29",
+  "title": "跨境早知道 V4｜11月29日",
+  "summary": "中国原产货卖到美国，拟议301税未生效，报价别统一再加20%。拿本次商品规格和既有进口申报单交报关行核归类、附表8位条目及范围限制，现行应税与拟议风险分列，书面回件后再确认。1月5日是意见和听证申请期限，非进口开征日。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "14:30:24开始新公开研究，先24小时再扩72小时，11去重事件/5重点；八入口实际命中/全文/指标边界见00，Exa本执行者两路成功，research两路429后fallback，不冒整体扫榜。已播28SP/27AWD/26SI/25退款/24箱规不重播。"
+  },
+  "editorial": {
+    "theme": "拟议20%关税，今天的美国报价该怎么核？",
+    "candidate_count_researched": 11,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "拟议20%关税，报价先别统一加",
+        "published_at": "2026-11-28",
+        "source_url": "https://www.10100.com/article/991645664",
+        "score": {
+          "relevance": 35,
+          "money_impact": 30,
+          "concrete_evidence": 14,
+          "hook_potential": 9,
+          "timeliness": 8,
+          "total": 96
+        },
+        "decision": "selected",
+        "reason": "当期物流文章讨论拟议301对成本的影响，官方仍为提案；今天可按SKU取本票归类与附表限制、现税和提案分账，不直接按消息统一加20%"
+      },
+      {
+        "region": "us",
+        "title": "Depop部分账户发货期限缩短",
+        "published_at": "2026-11-28",
+        "source_url": "https://www.valueaddedresource.net/depop-shortens-shipping-deadlines/",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 12,
+          "hook_potential": 8,
+          "timeliness": 7,
+          "total": 89
+        },
+        "decision": "rejected",
+        "reason": "媒体部分账户5天试验与官方买家10天自动退款口径不同，卖家现行操作页未齐；不能当全平台5天新规，且与本期税费不共题"
+      },
+      {
+        "region": "us",
+        "title": "美国仿冒品通报法的卖家资料链",
+        "published_at": "2026-11-29",
+        "source_url": "https://www.cifnews.com/news/407336186cbc",
+        "score": {
+          "relevance": 30,
+          "money_impact": 25,
+          "concrete_evidence": 10,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 82
+        },
+        "decision": "rejected",
+        "reason": "雨果11:50北京时间新文已读，但法案和CBP一手适用权限及本SKU动作未齐，不把共享权写成所有店铺资料自动推平台"
+      },
+      {
+        "region": "mexico",
+        "title": "墨西哥内陆燃油费2%核基数",
+        "published_at": "2026-11-27",
+        "source_url": "https://www.maersk.com/news/articles/2026/11/27/mexico-fuel-surcharge-update-december",
+        "score": {
+          "relevance": 33,
+          "money_impact": 29,
+          "concrete_evidence": 14,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 93
+        },
+        "decision": "rejected",
+        "reason": "官方2%按inlandhaulage而非整票，FMC正文2027年1月1日与NonFMC口径分开，可独立做本票核价强备选；本期不与美国关税混拼"
+      },
+      {
+        "region": "europe",
+        "title": "英国GBP钱包比两条到账路径",
+        "published_at": "2026-11-28",
+        "source_url": "https://news.didi-with-ai.com/daily/2026-11-28",
+        "score": {
+          "relevance": 30,
+          "money_impact": 26,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 86
+        },
+        "decision": "rejected",
+        "reason": "当期提醒加11月5日官方底座可核已放款余额与GBP供应商净到账费用，不能提早解冻或保证省钱；属于回款题，与关税不共题"
+      }
+    ],
+    "editor_review": {
+      "status": "needs_revision",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "待独立顺序三审，未提前填通过"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "拟议20%关税，报价先别统一加",
+      "what_happened": "11月28日物流作者文章讨论拟议301对卖家成本的影响；文中1月5日意见期限和IOR段新规实施说法的指向不清，不能判定作者指同一301税。回USTR11月25日原文，China措施仍为提案，最高20%有特定2026强迫劳动301扣减及AnnexA/B分支；1月5日评论/听证申请、1月25日听证，不是本提案统一生效日。",
+      "numbers": [
+        "20%",
+        "10000美元",
+        "2000美元"
+      ],
+      "effective_at": "2026-11-25官方发布提案、2026-11-28媒体产生当期核价触发；未确定本提案最终税率和开征日期。2027-01-05是评论/听证申请期限，2027-01-25听证开始，来源未给此截止时区/具体时刻，不造23:59。",
+      "affected_sellers": "中国原产商品进口美国的跨境卖家及其有权限进口商/报关代理；按本票商品规格、原产地、美国税号与实际进口时生效条款核，不扩至所有贸易方向或所有中国发货件。卖家不自行最终归类。",
+      "money_impact": "拟议税额不入当前已发生费用，报价当前依法适用的税与提案情景风险分列。主推SKU逐件确认8位附表条目及ScopeLimitations，净减哪条2026特定强迫劳动301由报关行按本票书面解释，不把旧2018或全部税统减，也不把最高20%简单全部再叠。 完全假设10000美元乘20%的2000美元仅是未核分类与扣减的内部粗压测，不是应缴税/最坏上限或已花费。",
+      "calculation": {
+        "basis": "完全假设海关货值10000美元，只用20%单项做未核归类/扣减的粗略内部压力测算，非本票法定税率、全部税负、最坏上限或真实客户税单。",
+        "formula": "假设压力数=10000美元×20%=2000美元；未核分类、排除条件、特定税扣减、替代方案与最终生效，不算现在应缴。",
+        "result": "2000美元只能进注明假设的情景风险栏，不入实际费用/已生效税项。正式税负须本票报关行依据实际进口时规则书面确认。"
+      },
+      "action": "按SKU取原产地/材质用途规格/最近既有美国进口申报单与经纪人明细，交报关行确认本次归类；从USTR中国预出版提案附A22页/附B130页核8位条目及范围限制，取对应行/附件/限制/扣减依据书面回件，当前税项与提案风险另列，未定生效不凭消息抢运。",
+      "evidence": [
+        {
+          "title": "新飞帆跨境物流：又一轮301在路上",
+          "url": "https://www.10100.com/article/991645664",
+          "source_type": "media",
+          "published_at": "2026-11-28",
+          "checked_at": "2026-11-29T06:35:24.864680Z",
+          "roles": [
+            "market_signal"
+          ],
+          "supports": "正文可见2026-11-28，作者讨论拟议301风险作当期市场trigger；1月5日意见期和IOR段新规说法未明确同一政策，不断言作者把本税开征。只采讨论触发，不采附表总数/玩具分类/运价预测/税率生效为事实。",
+          "markers": [
+            "2026-11-28",
+            "2027年1月5日",
+            "新规实施"
+          ]
+        },
+        {
+          "title": "USTR: Determinations and proposed actions in14Section301 investigations",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+          "source_type": "official",
+          "published_at": "2026-11-25",
+          "checked_at": "2026-11-29T06:35:24.864680Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "supports": "页面可见November25,2026，China提案最高20%净掉2026强迫劳动301对应已适用税，A最高10及B排除；January5,2027是comment/request截止，January25hearings。非统一开征日，PDF附表另人工页码审。",
+          "markers": [
+            "November 25, 2026",
+            "Annex A",
+            "January 5, 2027"
+          ]
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "看到20%，报价就加？",
+    "b": "1月5日，不是开征日。"
+  },
+  "voiceover_body": "卖中国原产货到美国的卖家，拟议20%关税还没生效，先别给整票成本统一加20%。\n\n看到1月5日，先查它指什么。官方这份关税提案，1月5日是交意见和申请听证，1月25日开听证。别把它们直接当开征日。\n\n今天拿主推货做张表。SKU、原产国、美国税号、当前税项、下一批进口安排。把最近一票美国进口申报单和本次材质、用途、规格交给报关行，确认本次归类。旧单不能直接照搬，新商品也别抄别人编码。\n\n打开官方中国提案，让报关行核到附表的8位条目，书面回三项：落在哪个附件、范围限制是否覆盖、已有税扣哪一项。只说是玩具，不能直接认定免税。\n\n报价拆成现行税项和提案风险两栏。这份方案提到的20%，还有特定已有税的扣减，不能把旧税全扣，也不能所有货再加20%。\n\n假设一万美元货值，直接按20%压测，是两千美元。这是未核分类和扣减的粗算，不是现在该缴的税，别填进已发生费用。这也不是风险上限，官方还在征求其他方案。\n\n对方已把提案当现税加进报价，就请他拆出依据。没确认适用范围和正式生效文件，先保留当前依法适用的税项，风险栏记待核。不为这条消息单独抢运。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "主选是拟议301核价，不替卖家最终归类/税负咨询，不把政策提案当已开征；市场物流文章讨论税费风险，1月5日意见期与IOR段新规说法未明指同一政策，不把它裁定为本301日期错误。官方事实由USTR原文/PDF核，不采供应商运费预测或统一抢运建议。",
+    "原官方11/25为事实底座，超72h不冒今日新闻；当期触发是11/28媒体正文可见日期，页面无时区，不用JinaPublishedTime或检索日换算。1/5为意见和听证申请日，1/25开听证；无统一进口税生效日，评论截止未给具体时刻/时区。",
+    "USTR China FRN预出版PDF人工读134页，附A第22页/附B第130页，HTSUS表是8位，普通描述通常参考，Ex/Pharma/Aircraft等ScopeLimitations需实核；美国10位归类由经纪人结合商品规格确认，不拿中文品名/中国HS或相似产品猜。PDF无独立公告日，用datedHTML原链接为事实日期，未假称PDF本身通过datedstrict。",
+    "最高20%是所述提案分支，另有备选方案最高40%讨论，不当最终定税或最坏上限；净减特定2026强迫劳动301适用税，非所有旧税，也不把2018旧301全扣。AnnexA最高10及B排除还有范围条件，玩具等大类不自动免新增或免全部税。",
+    "10000×20%=2000是完全假设内部粗压测，未核归类/排除/特定扣减/替代方案/正式生效，不是实际应缴或已发生费用。没有客户税单和省钱结果。按当前依法适用税项核报价，实际进口时法规变化另由经纪人确认，不把旧7501税率照搬新票。",
+    "既有美国进口申报单/经纪人明细只为回溯分类证据，新商品须材质用途规格和原产地，旧单不直接定本票税负。额外Govinfo2026-10-01只人工核7501用途，不用其信息收集期限替税期限，不编字段编号。",
+    "今天先核资料和书面回件，没被提案当现税加价且既有现行报价有据者留记录先不改；缺权限/归类或条款不清交授权进口商/报关行/CBP进一步核，未核填待核。没有正式适用生效文件不为本提案统一改已生效税率或单独抢运，其他真实合同/履约期限仍须遵守。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-11-29T06:35:24.864680Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": false,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-11-29T16:00:00+08:00"
+  }
+}

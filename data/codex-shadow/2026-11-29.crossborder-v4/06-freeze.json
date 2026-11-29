@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-29",
+  "version": "V4",
+  "frozen_at": "2026-11-29T14:52:09+08:00",
+  "on_time": true,
+  "reviewed_version": "05-final-candidate-v4.md",
+  "reviewed_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a",
+  "delivery_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a",
+  "input_derivation": "Only actual independent editorial approval metadata and publication.send_allowed added after PASS; source URLs/dates, candidates, hooks, body, action ledger and facts exactly match reviewed02-package-input-v4.json."
+}

@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-29",
+  "checked_at": "2026-11-29T14:52:41+08:00",
+  "build": {
+    "date": "2026-11-29",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 110.9,
+      "b": 111.7
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-11-29T06:52:16.444Z"
+  },
+  "source": {
+    "date": "2026-11-29",
+    "checked_at": "2026-11-29T06:52:18.578Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://www.10100.com/article/991645664",
+        "ok": true,
+        "matched_number": "301",
+        "matched_date": "2026-11-28",
+        "matched_markers": [
+          "2026-11-28",
+          "2027年1月5日",
+          "新规实施"
+        ]
+      },
+      {
+        "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+        "ok": true,
+        "matched_number": "301",
+        "matched_date": "November 25, 2026",
+        "matched_markers": [
+          "November 25, 2026",
+          "Annex A",
+          "January 5, 2027"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "dry_run_command": "npm run crossborder:v2:dispatch -- --date 2026-11-29",
+  "dry_run_marker": "[crossborder-v4:dws-group] date=2026-11-29 dry run validated; message not sent",
+  "input_sha256": "2df8f8e06053f3176a7b9fe6e8ecc43dd9d3b6bfd98d0424244e534206add39e",
+  "freeze": {
+    "date": "2026-11-29",
+    "version": "V4",
+    "frozen_at": "2026-11-29T14:52:09+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v4.md",
+    "reviewed_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a",
+    "delivery_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a",
+    "input_derivation": "Only actual independent editorial approval metadata and publication.send_allowed added after PASS; source URLs/dates, candidates, hooks, body, action ledger and facts exactly match reviewed02-package-input-v4.json."
+  },
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v4.md",
+      "review_file_sha256": "d37b67914c24f627670658a71eb8df610ec52643abad6cbd51def1ec60e77614",
+      "reviewed_file": "02-package-input-v4.json",
+      "reviewed_file_sha256": "2dc6c0e3861ef23cf75d236ef42c656fa0331572a311cb060cca00b77a5bc1da"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v4.md",
+      "review_file_sha256": "197307a39305c7022db4d6842bd2d6786e727fa7d09b42518dbb31dd2bc8ee27",
+      "reviewed_file": "04-action-candidate-v4.md",
+      "reviewed_file_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v4.md",
+      "review_file_sha256": "baa60f389430e7d4431d6af5a2fc207c97898d14447ec6ca79834bc581587a2d",
+      "reviewed_file": "05-final-candidate-v4.md",
+      "reviewed_file_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a"
+    }
+  ],
+  "delivery_sha256": "004a88ccb7dcdb4a8e4b6208563680b15d7d75c48f7ec1bb4e720710d7df936a",
+  "continuation_sha256": "7123c4a565026503e6aec657746beade78d333d299511a86e24848eff54d20bf",
+  "same_bytes_files": [
+    "data/codex-shadow/2026-11-29.crossborder-v4/06-final.md",
+    "data/codex-shadow/2026-11-29.crossborder-v4/06-delivery.md",
+    "data/codex-shadow/2026-11-29.crossborder-v4/2026-11-29.crossborder-v2.md",
+    "data/codex-shadow/2026-11-29.crossborder-v2.md"
+  ],
+  "dispatch_preflight_journal": [
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:16.253Z",
+      "stage": "build",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:16.464Z",
+      "stage": "build",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:16.464Z",
+      "stage": "source_check",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:18.603Z",
+      "stage": "source_check",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:18.603Z",
+      "stage": "artifacts",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:18.605Z",
+      "stage": "artifacts",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:18.605Z",
+      "stage": "authentication",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:19.478Z",
+      "stage": "authentication",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:19.479Z",
+      "stage": "group_lookup",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-29",
+      "mode": "dry_run",
+      "checked_at": "2026-11-29T06:52:20.026Z",
+      "stage": "group_lookup",
+      "status": "PASSED",
+      "attempt": 1
+    }
+  ],
+  "additional_references": {
+    "automated_strict_coverage": false,
+    "manual_review": "03-review-01-facts-v4.md",
+    "note": "China prepublicationFRN134pages manually audited at AnnexA22/B130/main16, no independentPDFpublicationdate invented; datedNov25officialHTML and Nov28marketarticle strict2URLs. GovinfoOct1form7501 manualpurpose only; not a customsdeadline."
+  },
+  "pure_selector_regression": {
+    "passed": 17,
+    "total": 17,
+    "actual_known_candidate_rendering_fixture": "16-candidate-list-rendering-fixture.json",
+    "source_projection_sha256": "88f6482b861d77d6bd6691e344c23b87b2a7a985919cff722f260bef8ca6e499"
+  },
+  "failure_regression": {
+    "passed": 7,
+    "total": 7,
+    "real_harmless_process_tree": true
+  },
+  "delivery_status": "NOT_SENT",
+  "pre_dispatch_preparation_history": [
+    {
+      "status": "FAILED_THEN_CORRECTED",
+      "stage": "temporary_freeze_helper",
+      "observed_by": "2026-11-29T14:52:00+08:00",
+      "exact_failure_time_recorded": false,
+      "reason": "Temporary helper did not recognize actual V4 facts-incremental-PASS wording. Stopped before creating formal JSON; next build exit1 because input absent. No source check, dispatch, or send occurred.",
+      "correction": "Read actual V4 review conclusion and SHA, accept that explicit PASS label only; no content or review result changed. Actual freeze14:52:09 then build/strict/full dryrun passed; original failure retained in02-edit-log."
+    }
+  ]
+}
