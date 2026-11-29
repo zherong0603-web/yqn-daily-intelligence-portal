@@ -1,13 +1,12 @@
 {
-  "date": "2026-11-29",
-  "checked_at": "2026-11-29T14:52:41+08:00",
-  "status": "READY_NOT_SENT",
-  "target": "跨境咨询每日内容",
+  "status": "DELIVERED",
+  "delivery_status": "DELIVERED",
+  "attempted_at": "2026-11-29T08:00:00.175Z",
+  "delivered_at": "2026-11-29T08:00:05.288Z",
   "idempotency_key": "crossborder-v4-group-2026-11-29",
-  "target_send_at": "2026-11-29T16:00:00+08:00",
+  "target": "跨境咨询每日内容",
+  "date": "2026-11-29",
   "frozen_at": "2026-11-29T14:52:09+08:00",
-  "on_time": true,
-  "delivered_at": null,
-  "automatic_resend": false,
-  "note": "独立三审/严格来源/完整无live干跑通过，尚未发送。16点当前任务唯一继续链执行原入口并核回执与全文，ATTEMPTED未核验不重试。"
+  "marker_verified": true,
+  "delivery_hash_verified": true
 }
