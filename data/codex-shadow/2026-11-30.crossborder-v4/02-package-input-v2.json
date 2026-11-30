@@ -1,0 +1,188 @@
+{
+  "format_version": "v2",
+  "date": "2026-11-30",
+  "title": "跨境早知道 V4｜11月30日",
+  "summary": "后台有看后搜索入口的美国TikTok卖家，先选一条自有视频，核最多5关键词与20商品是每视频上限、品牌型号必须匹配；评论Save会公开且不能代达人发。保存/审核/实际展示与订单成交分开，次日复核不保证量。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "实际14:31:56准备、14:32:34主执行者新研究，先24h再扩72h；11去重候选含不合格线索明确淘汰，另旧FBA45/90及Walmart常青不计当期数。8入口及Exa/Jina/原nodefetch边界见00。29拟议301/28SP预算/27AWD等既有主题不复播。"
+  },
+  "editorial": {
+    "theme": "视频让人去搜同款，后台的词和商品配对了吗？",
+    "candidate_count_researched": 11,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "TikTok看后搜索，词和商品别配错",
+        "published_at": "2026-11-30",
+        "source_url": "https://www.amz123.com/t/CFOrrBrb",
+        "score": {
+          "relevance": 35,
+          "money_impact": 27,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 96
+        },
+        "decision": "selected",
+        "reason": "当期AMZ介绍11月27日官方指南，今天可单条核关键词/同款商品/评论权限和审核回显，有具体入口；上限不是流量保证，不称今日新增或全店开放"
+      },
+      {
+        "region": "us",
+        "title": "TikTok虚拟套装显示库存0",
+        "published_at": "2026-11-28",
+        "source_url": "https://www.360kjt.com/news/tiktok-shop-us-virtual-bundles-all-sellers-20261126",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 8,
+          "total": 91
+        },
+        "decision": "rejected",
+        "reason": "11月26日官方底座可核组件仓库和SKU，不能虚改0库存；转换可能删SKU或废促销，能独立成篇但本期不混库存题"
+      },
+      {
+        "region": "us",
+        "title": "CBP供应链披露征意见延期",
+        "published_at": "2026-11-27",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24149.htm",
+        "score": {
+          "relevance": 30,
+          "money_impact": 25,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 8,
+          "total": 84
+        },
+        "decision": "rejected",
+        "reason": "一手延期至1月15日是征意见非明天强制新字段，具体资料链可准备但与昨天301连续政策题偏近；Lanta当期文无可见publication不借索引补日期"
+      },
+      {
+        "region": "mexico",
+        "title": "墨西哥内陆燃油费2%核报价基数",
+        "published_at": "2026-11-27",
+        "source_url": "https://www.maersk.com/news/articles/2026/11/27/mexico-fuel-surcharge-update-december",
+        "score": {
+          "relevance": 32,
+          "money_impact": 29,
+          "concrete_evidence": 14,
+          "hook_potential": 8,
+          "timeliness": 8,
+          "total": 91
+        },
+        "decision": "rejected",
+        "reason": "明天NonFMC适用前仍可核本票内陆基数/PCD/含项，FMC另按2027年1月1日，不把27日公告冒今天新发；独立备选不混搜索经营问题"
+      },
+      {
+        "region": "other",
+        "title": "加拿大2027费率按SKU比账",
+        "published_at": "2026-11-30",
+        "source_url": "https://www.360kjt.com/news/amazon-canada-2027-fba-referral-fees-20261105",
+        "score": {
+          "relevance": 30,
+          "money_impact": 27,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 87
+        },
+        "decision": "rejected",
+        "reason": "媒体正文真实11月30日，URL尾11月5日不是媒体日期；官方帖只相对时间，平均CAD0.21非每单固定，1月15和2月1分开，缺可见dated一手故不入本期主稿"
+      }
+    ],
+    "editor_review": {
+      "status": "needs_revision",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "待真实独立事实→经营→主编三审，未提前批准"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "TikTok看后搜索，词和商品别配错",
+      "what_happened": "AMZ11月30日介绍美国TikTok看后搜索指南，官方页可见更新11月27日。已有入口店铺可按视频核搜索词和同款商品，Myvideos可配置自有视频，Creatorvideos只限符合条件达人内容，Topvideos仅研究榜；不是11月30日全部店铺新开放。",
+      "numbers": [
+        "5个关键词",
+        "20件商品",
+        "500字符"
+      ],
+      "effective_at": "2026-11-30媒体报道、2026-11-27官方指南更新均为页面可见日期；未标时区或统一全量开通时间。更新通常T+1但关键词需审核，来源未给统一时区/具体时刻，不换算明天几点或24小时保证。无卖家统一报名截止。",
+      "affected_sellers": "美国TikTokShop已可访问Post-view Search的卖家及本店授权运营；先做自己账号符合条件的视频。达人视频只有系统识别并进入本店后台的合格内容可配词/关联，不能代达人发评论；没有入口找账户经理/授权运营，不声明所有店铺必有。",
+      "money_impact": "配置影响搜索订单/成交额承接及可核归因。每视频5关键词、20商品与自有评论500字符是独立上限，不转成收入。SearchGMV按后台实际币种录，如美元保留美元；利润另核退款、货值及履约账，不许诺免费或广告费归零。",
+      "calculation": {
+        "basis": "提交前分别取本视频当前关键词条数、关联商品数、合格自有评论字符数；三个独立官方上限，不伪造本店当前计数。",
+        "formula": "关键词条数≤5；关联商品数≤20；合格自有评论字符数≤500。分别与各自上限比较，不相乘、不要求填满。",
+        "result": "核实际已选条数及真实匹配，正确设置先不改。独立上限不推美元收入；经营结果另按实际Searchorders/SearchGMV与已核退款、货值、履约账口径核。"
+      },
+      "action": "从官页Access进本店看后搜索，选单条Myvideos，核每视频最多5关键词/20商品及同款；新Optimize、旧更新提交进编辑。预览确认后授权保存，评论仅合格自有500字符且Save公开，不代达人。次日核审核/展示/订单GMV；设置正确取消，别盲批量覆盖。",
+      "evidence": [
+        {
+          "title": "AMZ123: TikTok Shop美国站新增视频搜索优化功能",
+          "url": "https://www.amz123.com/t/CFOrrBrb",
+          "source_type": "media",
+          "published_at": "2026-11-30",
+          "checked_at": "2026-11-30T06:41:53.468831Z",
+          "roles": [
+            "market_signal"
+          ],
+          "supports": "原可见11月30日04:02未标时区；介绍官指南更新，只作当期问题触发，不把标题新增等同全店当日开放，不采媒体阅读数作社媒赞转或实际销量。",
+          "markers": [
+            "2026-11-30",
+            "搜索"
+          ]
+        },
+        {
+          "title": "TikTokShopUS: Post-view Search",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=2548295378323252&lang=en",
+          "source_type": "official",
+          "published_at": "2026-11-27",
+          "checked_at": "2026-11-30T06:41:53.468831Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "supports": "原可见Updatedat11/27/2026；Access为Products路径，正文另提Marketing，以本店可见界面/真实Access核；每视频5词20商品、自有评论500字符Save公开、达人不可代评、T+1需审且不保证展示/排名。",
+          "markers": [
+            "11/27/2026",
+            "Post-View",
+            "20"
+          ]
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "搜同款，别配错货！",
+    "b": "5个关键词，型号别串了。"
+  },
+  "voiceover_body": "美国TikTok卖家，看后搜索指南更新了，每条视频最多5个关键词，先核搜索流量对应的是哪件货。\n\n看完视频，再去搜同款，这段叫看后搜索。今天进卖家中心，找商品里的Search Optimization，再开Post-view Search。店里找不到入口，就问客户经理。\n\n先挑一条自己的视频，开我的视频，记下视频编号和日期范围。核搜索词和关联商品。片子里是A款，词和商品别配成B款；有型号，型号也要对上。\n\n每条最多5个关键词、20个商品，这些是上限，不要求填满。别因为同一品牌，就把另一个型号塞进去。\n\n新设置点Optimize；已经配过的，从更新提交进编辑。自有视频能写评论，上限500个字符。保存后评论会公开发出；达人视频不能替达人评论。\n\n先看预览，再保存，记下提交前后的词和商品。今天先做一条，批量会覆盖旧设置，别一口气全改。次日回来看审核和实际展示，保存成功不能直接记已展示。\n\n复查时，按同一日期范围分开看搜索量、商品展示、搜索订单和搜索成交额。搜索成交额要回本店账单核退款、货值和物流费，别直接填利润。设置没错就先不改；关键词未通过，先核是不是同款、品牌和型号，不保证改完就有曝光或订单。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "本期是11/30媒体介绍11/27指南，不说11/30功能首次全量开放。美国本店能见入口、有权限者才操作；官页TLDR/Access为Products、部分正文Marketing，两处不一致不编稳定全店路径，找不到转账户经理。真实Access href product/search-operations?shop_region=US只作入口，不登录用户账号。",
+    "每视频最多5关键词和20关联商品，不是每关键词20商品或强制填满。首选单条自有视频，品牌/型号/颜色规格等按同款规则，不能同品牌就换型号，也不以20上限给无关商品引流。Topvideos仅类目研究，不能直接编辑或证明本店可配所有榜单作品。",
+    "Myvideos仅合格自有账号/关联账号视频允许评论500字符，Save通过绑定账号公开发布，不是私有草稿。Creatorvideos仅合格进入本店后台内容可词/商品，不能代达人评论。不要求本Agent实际登录/改店/发布，本次仅稿与原群交付。",
+    "更新通常T+1且关键词必须系统审核；不承诺次日某时或24h准时展示、不承诺审核通过必有展示/排名/成交。保存、审核状态、实际展示、订单、成交额分别记，未通过查审核反馈与相关性不反复盲提交。",
+    "批量最多20视频与单视频20商品是不同范围，批量会替换已存在配置，首轮先一条，不直接全量覆盖。智能推荐最多10条是另一功能，不把91%同品识别当本店审核率/转化率，本稿不报该数、不拿系统建议代替同款核对。",
+    "本期分别核5关键词/20商品/合格自有评论500字符，不制作无必要交叉矩阵、不要求填满或把配置数当曝光订单和美元收入。A款/B款只作示意，没有客户事故或真实获流成果。",
+    "SearchGMV只按官文定义的本路径归因商品成交额，未核含税/运费/取消退款净额算法，不擅称平台必未扣退款。按实际币种和日期范围记录，退款/货值/履约费在本店账单按已核口径另核，防重复扣款；无真实金额不编GMV或保证省费用。",
+    "非购物车视频优化不加额外CPS的官页特定说法未扩成所有工具免费/联盟费广告费归零，本稿不据此虚算省钱。对比数据记录相同口径的选定日期/时区和视频范围，不能把促销/投流/价格变化混成改词的因果提升。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-11-30T06:41:53.468831Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": false,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-11-30T16:00:00+08:00"
+  }
+}

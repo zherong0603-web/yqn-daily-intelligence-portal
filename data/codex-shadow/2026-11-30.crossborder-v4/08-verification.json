@@ -1,0 +1,196 @@
+{
+  "date": "2026-11-30",
+  "checked_at": "2026-11-30T14:56:55+08:00",
+  "build": {
+    "date": "2026-11-30",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 110.8,
+      "b": 111.8
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-11-30T06:56:19.387Z"
+  },
+  "source": {
+    "date": "2026-11-30",
+    "checked_at": "2026-11-30T06:56:22.674Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://www.amz123.com/t/CFOrrBrb",
+        "ok": true,
+        "matched_number": "500",
+        "matched_date": "2026-11-30",
+        "matched_markers": [
+          "2026-11-30",
+          "搜索"
+        ]
+      },
+      {
+        "url": "https://seller-us.tiktok.com/university/essay",
+        "ok": true,
+        "matched_number": "500",
+        "matched_date": "11/27/2026",
+        "matched_markers": [
+          "11/27/2026",
+          "Post-View",
+          "20"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "dry_run_command": "npm run crossborder:v2:dispatch -- --date 2026-11-30",
+  "dry_run_marker": "[crossborder-v4:dws-group] date=2026-11-30 dry run validated; message not sent",
+  "input_sha256": "dd2e404e6a23506dc7f597073224f8ebd2eb10332b5da964a6a352e914da2a20",
+  "freeze": {
+    "date": "2026-11-30",
+    "version": "V3",
+    "frozen_at": "2026-11-30T14:56:09+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v3.md",
+    "reviewed_sha256": "71b15bb0e319b577783f1a89cb7ad6513bca6f3f3bfe58504e9bfa53f6155263",
+    "delivery_sha256": "71b15bb0e319b577783f1a89cb7ad6513bca6f3f3bfe58504e9bfa53f6155263",
+    "input_derivation": "Only actual independent editorial approval metadata and publication.send_allowed added after PASS; source URLs/dates, candidates, hooks, body, action ledger and facts exactly match reviewed02-package-input-v3.json."
+  },
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v3.md",
+      "review_file_sha256": "72463d9a5f7f49818dae12e7158618147d716dfa69eb4b9314bc5670a146ecb5",
+      "reviewed_file": "02-package-input-v3.json",
+      "reviewed_file_sha256": "8a888de233480075e6e14e5c391f8345c45572abeebd57d20ebfa3f097dab87e"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v3.md",
+      "review_file_sha256": "425a5982265e2b67184aa908286fe20159ffb84dc881140d38d6df063256329c",
+      "reviewed_file": "04-action-candidate-v3.md",
+      "reviewed_file_sha256": "71b15bb0e319b577783f1a89cb7ad6513bca6f3f3bfe58504e9bfa53f6155263"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v3.md",
+      "review_file_sha256": "867754241cbe63acbc2904a9feca05544f52973441215fa17c9c7de53da16edf",
+      "reviewed_file": "05-final-candidate-v3.md",
+      "reviewed_file_sha256": "71b15bb0e319b577783f1a89cb7ad6513bca6f3f3bfe58504e9bfa53f6155263"
+    }
+  ],
+  "delivery_sha256": "71b15bb0e319b577783f1a89cb7ad6513bca6f3f3bfe58504e9bfa53f6155263",
+  "continuation_sha256": "760df0afbcecf37a38a2ef936813781931684b83c7c8f11a749c40cdee7f8976",
+  "same_bytes_files": [
+    "data/codex-shadow/2026-11-30.crossborder-v4/06-final.md",
+    "data/codex-shadow/2026-11-30.crossborder-v4/06-delivery.md",
+    "data/codex-shadow/2026-11-30.crossborder-v4/2026-11-30.crossborder-v2.md",
+    "data/codex-shadow/2026-11-30.crossborder-v2.md"
+  ],
+  "dispatch_preflight_journal": [
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:19.184Z",
+      "stage": "build",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:19.407Z",
+      "stage": "build",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:19.407Z",
+      "stage": "source_check",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:22.695Z",
+      "stage": "source_check",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:22.695Z",
+      "stage": "artifacts",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:22.697Z",
+      "stage": "artifacts",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:22.697Z",
+      "stage": "authentication",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:23.770Z",
+      "stage": "authentication",
+      "status": "PASSED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:23.770Z",
+      "stage": "group_lookup",
+      "status": "STARTED",
+      "attempt": 1
+    },
+    {
+      "date": "2026-11-30",
+      "mode": "dry_run",
+      "checked_at": "2026-11-30T06:56:24.343Z",
+      "stage": "group_lookup",
+      "status": "PASSED",
+      "attempt": 1
+    }
+  ],
+  "additional_references": {
+    "automated_strict_coverage": false,
+    "manual_review": "03-review-01-facts-v3.md",
+    "note": "Two dated formal URLs are Nov30AMZ and Nov27officialPostview. Fulltext menuconflict/eligibility/comments/review/metrics manually audited in same officialsource; automatic visible-date/markers do not certify every field or real shop results. No extra undated source invented."
+  },
+  "pure_selector_regression": {
+    "passed": 17,
+    "total": 17,
+    "actual_known_candidate_rendering_fixture": "16-candidate-list-rendering-fixture.json",
+    "source_projection_sha256": "88f6482b861d77d6bd6691e344c23b87b2a7a985919cff722f260bef8ca6e499"
+  },
+  "failure_regression": {
+    "passed": 7,
+    "total": 7,
+    "real_harmless_process_tree": true
+  },
+  "delivery_status": "NOT_SENT"
+}
