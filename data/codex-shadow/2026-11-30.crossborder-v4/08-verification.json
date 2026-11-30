@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "checked_at": "2026-11-30T14:56:55+08:00",
+  "checked_at": "2026-11-30T17:10:06+08:00",
   "build": {
     "date": "2026-11-30",
     "content_valid": true,
@@ -14,11 +14,11 @@
       "b": 111.8
     },
     "automated_blockers": [],
-    "checked_at": "2026-11-30T06:56:19.387Z"
+    "checked_at": "2026-11-30T09:08:21.835Z"
   },
   "source": {
     "date": "2026-11-30",
-    "checked_at": "2026-11-30T06:56:22.674Z",
+    "checked_at": "2026-11-30T09:08:29.267Z",
     "all_ok": true,
     "checked_count": 2,
     "failed_count": 0,
@@ -192,5 +192,125 @@
     "total": 7,
     "real_harmless_process_tree": true
   },
-  "delivery_status": "NOT_SENT"
+  "delivery_status": "DELIVERED",
+  "delivery_failure": {
+    "date": "2026-11-30",
+    "checked_at": "2026-11-30T16:00:24+08:00",
+    "status": "BLOCKED_PRE_SEND",
+    "reason": "正式命令或送达核验未通过，详见白名单阶段证据",
+    "attempt_state": null,
+    "idempotency_key": "crossborder-v4-group-2026-11-30",
+    "target": "跨境咨询每日内容",
+    "automatic_resend": false,
+    "failure_stage": "source_check",
+    "failure_code": "CHECK_FAILED",
+    "source_failures": [
+      {
+        "index": 0,
+        "code": "SOURCE_CHECK_FAILED"
+      }
+    ],
+    "stage_events": [
+      {
+        "checked_at": "2026-11-30T08:00:00.200000+00:00",
+        "stage": "build",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:00.434000+00:00",
+        "stage": "build",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:00.434000+00:00",
+        "stage": "source_check",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:24.958000+00:00",
+        "stage": "source_check",
+        "status": "FAILED",
+        "attempt": 1,
+        "code": "CHECK_FAILED",
+        "source_failures": [
+          {
+            "index": 0,
+            "code": "SOURCE_CHECK_FAILED"
+          }
+        ]
+      }
+    ]
+  },
+  "readback_all_ok": true,
+  "initial_delivery_failure": {
+    "date": "2026-11-30",
+    "checked_at": "2026-11-30T16:00:24+08:00",
+    "status": "BLOCKED_PRE_SEND",
+    "reason": "正式命令或送达核验未通过，详见白名单阶段证据",
+    "attempt_state": null,
+    "idempotency_key": "crossborder-v4-group-2026-11-30",
+    "target": "跨境咨询每日内容",
+    "automatic_resend": false,
+    "failure_stage": "source_check",
+    "failure_code": "CHECK_FAILED",
+    "source_failures": [
+      {
+        "index": 0,
+        "code": "SOURCE_CHECK_FAILED"
+      }
+    ],
+    "stage_events": [
+      {
+        "checked_at": "2026-11-30T08:00:00.200000+00:00",
+        "stage": "build",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:00.434000+00:00",
+        "stage": "build",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:00.434000+00:00",
+        "stage": "source_check",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-11-30T08:00:24.958000+00:00",
+        "stage": "source_check",
+        "status": "FAILED",
+        "attempt": 1,
+        "code": "CHECK_FAILED",
+        "source_failures": [
+          {
+            "index": 0,
+            "code": "SOURCE_CHECK_FAILED"
+          }
+        ]
+      }
+    ]
+  },
+  "recovery": {
+    "executor": "root",
+    "fresh_complete_dry_run": "PASS",
+    "exact_live_exit": 0,
+    "marker_verified": true,
+    "delivered_at": "2026-11-30T09:08:31.163Z",
+    "delivery_on_time": false,
+    "delivery_lateness_seconds": 4111.163,
+    "readback_file": "10-delivery-check.json",
+    "no_additional_send_by_archiver": true
+  }
 }

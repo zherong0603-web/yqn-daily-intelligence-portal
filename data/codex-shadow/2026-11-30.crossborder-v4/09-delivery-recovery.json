@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "recorded_at": "2026-11-30T17:10:06+08:00",
+  "initial_run": {
+    "status": "BLOCKED",
+    "checked_at": "2026-11-30T16:00:24+08:00",
+    "attempt_state": null,
+    "failure_stage": "source_check",
+    "failure_code": "CHECK_FAILED",
+    "source_failures": [
+      {
+        "index": 0,
+        "code": "SOURCE_CHECK_FAILED"
+      }
+    ],
+    "snapshot": "07-delivery-initial-blocked.json",
+    "snapshot_sha256": "e2f16b873e9b7dbfcdc7fd9d324230e22d0772871bfe332ab9ff5580cc2e611a",
+    "private_initial_status_preserved": true,
+    "old_finalizer": {
+      "date": "2026-11-30",
+      "checked_at": "2026-11-30T16:00:28+08:00",
+      "status": "STOPPED_WITHOUT_NEW_COMMIT",
+      "delivery_status": "BLOCKED"
+    }
+  },
+  "source_error_observation": {
+    "observer": "root",
+    "index": 0,
+    "error": "aborted",
+    "official_index_1_ok": true,
+    "observed_before_recovery_dry_run": true,
+    "exact_observation_time_not_recorded": true,
+    "original_report_overwritten_by_later_checks": true,
+    "scope": "Parent root directly observed original source-check.error before its recovery checks. This archival worker did not independently reread that original report after overwrite. Aborted alone does not establish network, authentication or underlying timeout cause."
+  },
+  "recovery": {
+    "executor": "root",
+    "before_live_no_date_attempt_confirmed_by_root": true,
+    "complete_dry_run": "PASS",
+    "exact_live_exit": 0,
+    "marker_verified": true,
+    "attempted_at": "2026-11-30T09:08:21.588Z",
+    "delivered_at": "2026-11-30T09:08:31.163Z",
+    "delivery_on_time": false,
+    "delivery_lateness_seconds": 4111.163,
+    "readback": {
+      "date": "2026-11-30",
+      "checked_at": "2026-11-30T17:10:06+08:00",
+      "complete": true,
+      "has_more": false,
+      "unique_title_matches": 1,
+      "candidate_rows": 5,
+      "body_paragraphs_matched": 8,
+      "body_paragraphs_total": 8,
+      "delivery_units_matched": 46,
+      "delivery_units_total": 46,
+      "strict_delivery_units_matched": 46,
+      "candidate_ordinal_adjustments": [],
+      "readback_window_start": "2026-11-30T17:08:19.588+08:00",
+      "readback_window_end": "2026-11-30T17:10:31.163+08:00",
+      "theme": true,
+      "action_window": true,
+      "order_ledger": true,
+      "hook_a": true,
+      "hook_b": true,
+      "source": true,
+      "candidate_reasons": true,
+      "full_delivery_text": true,
+      "all_ok": true
+    }
+  },
+  "constraints": {
+    "content_unchanged": true,
+    "schedule_unchanged": true,
+    "archiver_no_send": true,
+    "no_new_continuation": true,
+    "original_failure_not_rewritten_success": true
+  }
+}
