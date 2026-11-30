@@ -569,6 +569,7 @@ export interface CrossborderSourceCheck {
   matched_markers: string[];
   date_source_url?: string;
   error?: string;
+  error_code?: string;
 }
 
 function isPrivateAddress(address: string): boolean {
@@ -655,7 +656,35 @@ async function assertSafePublicSourceUrl(input: string | URL, allowDnsRecovery: 
   return { url };
 }
 
-function fetchPinnedSource({ url, pinnedAddress }: SourceRoute & { pinnedAddress: string }): Promise<Response> {
+const sourceNetworkCodes = new Set(["ECONNRESET", "ECONNREFUSED", "ETIMEDOUT", "EAI_AGAIN", "ENOTFOUND", "UND_ERR_CONNECT_TIMEOUT", "UND_ERR_HEADERS_TIMEOUT", "UND_ERR_BODY_TIMEOUT", "UND_ERR_SOCKET"]);
+class SourceFailure extends Error {
+  constructor(readonly code: string, message: string) { super(message); }
+}
+function sourceTransportCodes(error: unknown): { network: boolean; tls: boolean; incomplete: boolean } {
+  const seen = new Set<unknown>();
+  let current = error;
+  let network = false;
+  let tls = false;
+  for (let depth = 0; current && typeof current === "object" && depth < 5 && !seen.has(current); depth++) {
+    seen.add(current);
+    const value = current as { code?: string; cause?: unknown };
+    tls ||= /CERT|TLS|SSL|DEPTH_ZERO|SELF_SIGNED|UNABLE_TO_VERIFY/.test(value.code || "");
+    network ||= sourceNetworkCodes.has(value.code || "");
+    current = value.cause;
+  }
+  const incomplete = !!current && typeof current === "object";
+  return { network: network && !tls && !incomplete, tls, incomplete };
+}
+function typedSourceNetwork(error: unknown): boolean { return sourceTransportCodes(error).network; }
+function transportFailure(error: unknown, ownedTimeout: AbortSignal): SourceFailure {
+  if (sourceTransportCodes(error).incomplete) return new SourceFailure("SOURCE_CHECK_FAILED", "source transport cause chain is incomplete");
+  if (sourceTransportCodes(error).tls) return new SourceFailure("SOURCE_CHECK_FAILED", "source TLS validation failed");
+  if (ownedTimeout.aborted && ownedTimeout.reason?.name === "TimeoutError") return new SourceFailure("SOURCE_TIMEOUT", "source request exceeded its local deadline");
+  if (typedSourceNetwork(error)) return new SourceFailure("SOURCE_NETWORK_TRANSIENT", "source transport failed with a recognized network code");
+  return new SourceFailure("SOURCE_CHECK_FAILED", "source transport failed without a verified transient cause");
+}
+
+function fetchPinnedSource({ url, pinnedAddress }: SourceRoute & { pinnedAddress: string }, signal: AbortSignal): Promise<Response> {
   return new Promise((resolve, reject) => {
     httpsGet({
       hostname: pinnedAddress,
@@ -667,7 +696,7 @@ function fetchPinnedSource({ url, pinnedAddress }: SourceRoute & { pinnedAddress
       checkServerIdentity: (_name, cert) => checkServerIdentity(url.hostname, cert),
       agent: false,
       maxHeaderSize: 65_536,
-      signal: AbortSignal.timeout(20_000),
+      signal,
     }, (incoming) => {
       try {
         const status = incoming.statusCode ?? 502;
@@ -688,7 +717,7 @@ function fetchPinnedSource({ url, pinnedAddress }: SourceRoute & { pinnedAddress
   });
 }
 
-async function fetchPublicSource(url: string | URL, fetchImpl: typeof fetch, requiredOrigin?: string): Promise<{ data: Buffer; finalUrl: URL }> {
+async function fetchPublicSource(url: string | URL, fetchImpl: typeof fetch, requiredOrigin?: string, timeoutMs = 20_000): Promise<{ data: Buffer; finalUrl: URL }> {
   const checkUrl = async (input: string | URL): Promise<SourceRoute> => {
     const candidate = new URL(input);
     if (requiredOrigin && candidate.origin !== requiredOrigin) throw new Error("PDF and publication index must have the same origin, including redirects");
@@ -697,15 +726,17 @@ async function fetchPublicSource(url: string | URL, fetchImpl: typeof fetch, req
   let route = await checkUrl(url);
   for (let redirect = 0; redirect <= 3; redirect += 1) {
     const { url: current, pinnedAddress } = route;
+    const deadline = performance.now() + timeoutMs;
+    const signal = AbortSignal.timeout(timeoutMs);
     let response: Response;
     try {
-      response = pinnedAddress ? await fetchPinnedSource({ url: current, pinnedAddress }) : await fetchImpl(current, {
+      response = pinnedAddress ? await fetchPinnedSource({ url: current, pinnedAddress }, signal) : await fetchImpl(current, {
         headers: { "User-Agent": sourceUserAgent },
         redirect: "manual",
-        signal: AbortSignal.timeout(20_000),
+        signal,
       });
     } catch (error) {
-      if (fetchImpl !== fetch || pinnedAddress) throw error;
+      if (fetchImpl !== fetch || pinnedAddress || signal.aborted || !typedSourceNetwork(error)) throw transportFailure(error, signal);
       const pythonFetch = String.raw`
 import ipaddress, socket, sys, urllib.parse, urllib.request
 u = urllib.parse.urlparse(sys.argv[1])
@@ -728,11 +759,24 @@ if len(data) > 3000000:
     raise SystemExit('response too large')
 sys.stdout.buffer.write(data)
 `;
-      const { stdout } = await execFileAsync("python3", ["-c", pythonFetch, current.href], {
+      let stdout: Buffer;
+      const remaining = Math.floor(deadline - performance.now());
+      if (remaining <= 0) throw new SourceFailure("SOURCE_TIMEOUT", "source request exceeded its local deadline");
+      try {
+      ({ stdout } = await execFileAsync("python3", ["-c", pythonFetch, current.href], {
         encoding: "buffer",
         maxBuffer: 3_200_000,
-        timeout: 30_000,
-      });
+        timeout: remaining,
+        signal,
+      }));
+      } catch (fallbackError) {
+        // Only this child's owned cancellation/timer proves a local timeout.
+        const failure = fallbackError as { code?: string; cause?: unknown; killed?: boolean; signal?: string };
+        if (failure.code === "ABORT_ERR" && failure.cause === signal.reason && signal.aborted) throw transportFailure(fallbackError, signal);
+        if (failure.killed === true && failure.signal === "SIGTERM" && performance.now() >= deadline) throw new SourceFailure("SOURCE_TIMEOUT", "source request exceeded its local deadline");
+        throw new SourceFailure("SOURCE_CHECK_FAILED", "source fallback failed without a verified transient cause");
+      }
+      if (signal.aborted || performance.now() >= deadline) throw new SourceFailure("SOURCE_TIMEOUT", "source request exceeded its local deadline");
       return { data: stdout, finalUrl: current };
     }
     if (response.status >= 300 && response.status < 400) {
@@ -742,7 +786,10 @@ sys.stdout.buffer.write(data)
       route = await checkUrl(new URL(location, current));
       continue;
     }
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    if (!response.ok) {
+      await response.body?.cancel();
+      throw new SourceFailure([429, 502, 503, 504].includes(response.status) ? "SOURCE_HTTP_TRANSIENT" : "SOURCE_HTTP_REJECTED", `HTTP ${response.status}`);
+    }
     const declaredLength = Number(response.headers.get("content-length") || "0");
     if (declaredLength > 3_000_000) throw new Error("source response is too large");
     const reader = response.body?.getReader();
@@ -760,6 +807,9 @@ sys.stdout.buffer.write(data)
         }
         chunks.push(chunk.value);
       }
+    } catch (error) {
+      if (error instanceof Error && error.message === "source response is too large") throw error;
+      throw transportFailure(error, signal);
     } finally {
       reader.releaseLock();
     }
@@ -845,9 +895,26 @@ async function extractSourcePdf(data: Buffer): Promise<string> {
   }
 }
 
+function safeSourceFailure(error: unknown): { error: string; error_code: string } {
+  if (error instanceof SourceFailure) return { error: error.message, error_code: error.code };
+  if (typedSourceNetwork(error)) return { error: "source transport failed with a recognized network code", error_code: "SOURCE_NETWORK_TRANSIENT" };
+  const message = error instanceof Error ? error.message : "";
+  const safe = new Set([
+    "visible source date does not match published_at", "publication index must link the exact PDF with the claimed date in visible anchor text",
+    "PDF and publication index must have the same origin, including redirects", "a publication index is only allowed for official PDF sources",
+    "PDF source does not contain a PDF document", "PDF extraction failed (missing parser, invalid PDF, or extraction limit)", "source response is too large", "source response has no body",
+    "source redirected too many times", "public DNS recovery failed", "public DNS recovery did not return a safe public IPv4 answer",
+    "source URL must be public HTTPS without embedded credentials", "source URL contains a sensitive query parameter",
+    "source URL uses a non-standard port", "source URL targets a local host", "source URL targets a private address", "source hostname resolves to a private address",
+  ]);
+  return { error: safe.has(message) ? message : "source verification failed",
+    error_code: message === "visible source date does not match published_at" ? "VISIBLE_DATE_MISMATCH" : "SOURCE_CHECK_FAILED" };
+}
+
 export async function verifyCrossborderV2Sources(
   brief: CrossborderV2Brief,
   fetchImpl: typeof fetch = fetch,
+  options: { timeoutMs?: number } = {},
 ): Promise<CrossborderSourceCheck[]> {
   const checks: CrossborderSourceCheck[] = [];
   for (const signal of brief.signals) {
@@ -857,7 +924,7 @@ export async function verifyCrossborderV2Sources(
       try {
         const dateIndex = evidence.published_at_source_url;
         if (dateIndex && evidence.source_type !== "official") throw new Error("a publication index is only allowed for official PDF sources");
-        const { data, finalUrl } = await fetchPublicSource(evidence.url, fetchImpl, dateIndex ? new URL(evidence.url).origin : undefined);
+        const { data, finalUrl } = await fetchPublicSource(evidence.url, fetchImpl, dateIndex ? new URL(evidence.url).origin : undefined, options.timeoutMs);
         const isPdf = data.subarray(0, 5).toString("ascii") === "%PDF-";
         if (!isPdf && (dateIndex || /\.pdf$/i.test(finalUrl.pathname))) throw new Error("PDF source does not contain a PDF document");
         const visible = isPdf ? await extractSourcePdf(data) : decodeHtmlEntities(data.toString("utf8"))
@@ -866,7 +933,7 @@ export async function verifyCrossborderV2Sources(
           .replace(/\s+/g, " ");
         let matchedDate = findVisibleDate(visible, evidence.published_at);
         if (dateIndex) {
-          const index = await fetchPublicSource(dateIndex, fetchImpl, finalUrl.origin);
+          const index = await fetchPublicSource(dateIndex, fetchImpl, finalUrl.origin, options.timeoutMs);
           matchedDate = findPdfIndexDate(index.data.toString("utf8"), index.finalUrl, finalUrl, evidence.published_at);
           if (!matchedDate) throw new Error("publication index must link the exact PDF with the claimed date in visible anchor text");
           dateSourceUrl = redactSourceUrl(index.finalUrl.href);
@@ -901,6 +968,7 @@ export async function verifyCrossborderV2Sources(
             matched_date: matchedDate,
             matched_markers: matchedMarkers,
             ...(dateSourceUrl ? { date_source_url: dateSourceUrl } : {}),
+            error_code: "EVIDENCE_MARKER_MISSING",
             error: `source page is missing ${evidence.markers.length - matchedMarkers.length} required evidence marker(s)`,
           });
           continue;
@@ -921,7 +989,7 @@ export async function verifyCrossborderV2Sources(
           matched_date: null,
           matched_markers: matchedMarkers,
           ...(dateSourceUrl ? { date_source_url: dateSourceUrl } : {}),
-          error: error instanceof Error ? error.message : "source verification failed",
+          ...safeSourceFailure(error),
         });
       }
     }

@@ -109,11 +109,6 @@ export function runDispatchCommand(command, args, options = {}) {
   }
   if (result.status !== 0) {
     const error = new Error("Crossborder child command failed");
-    // Classify locally; raw child output is deliberately not retained.
-    const output = `${result.stdout || ""} ${result.stderr || ""}`;
-    if (/ETIMEDOUT|ECONNRESET|EAI_AGAIN|ENOTFOUND|socket hang up|timed? ?out|HTTP (429|50[234])/i.test(output)) {
-      error.code = "NETWORK_TRANSIENT";
-    }
     throw error;
   }
   return result.stdout || "";
@@ -199,6 +194,24 @@ export function sendCrossborderV2Dws({
     throw new Error("Crossborder V4 live delivery opens at 16:00 Asia/Shanghai");
   }
   const stateFile = path.join(cwd, "logs", "automation", ".crossborder-v4-dws-group-state.json");
+  const guardState = () => {
+    if (!options.live) return;
+    const memory = path.join(cwd, "logs", "automation", "yqn-2.md");
+    const marker = `[crossborder-v4:dws-group-delivered] date=${options.date} status=`;
+    if (existsSync(memory) && readFileSync(memory, "utf8").replace(/`/g, "").split("\n").some(line =>
+      ["DELIVERED", "READ", "UNREAD"].some(status => line.includes(marker + status) && !/[A-Za-z0-9_]/.test(line.split(marker + status)[1]?.[0] || "")))) {
+      throw Object.assign(new Error("already delivered"), { code: "ALREADY_DELIVERED" });
+    }
+    const status = String(loadState(stateFile).dates[options.date]?.status || "").toUpperCase();
+    if (status === "DELIVERED") throw Object.assign(new Error("already delivered"), { code: "ALREADY_DELIVERED" });
+    if (status === "ATTEMPTED") throw new Error("Crossborder V4 DWS blocked: a prior group attempt has no verified delivery");
+    if (status) throw new Error("Crossborder V4 DWS blocked: unrecognized prior delivery state");
+  };
+  const duplicate = () => {
+    log(`[crossborder-v4:dws-group] date=${options.date} already delivered; duplicate skipped`);
+    return { status: "DELIVERED", duplicate: true };
+  };
+  try { guardState(); } catch (error) { if (error.code === "ALREADY_DELIVERED") return duplicate(); throw error; }
   // Stay below the existing continuation's 360-second parent timeout.
   const deadline = monotonic() + 300_000;
   const budget = () => {
@@ -217,6 +230,7 @@ export function sendCrossborderV2Dws({
   };
   const step = (stage, operation, recover = false) => {
     for (let attempt = 1; ; attempt++) {
+      if (recover) guardState();
       record(stage, "STARTED", attempt);
       const began = Date.now();
       try {
@@ -224,7 +238,7 @@ export function sendCrossborderV2Dws({
         record(stage, "PASSED", attempt);
         return value;
       } catch (error) {
-        const code = safeFailureCode(error);
+        let code = safeFailureCode(error);
         let evidence = {};
         if (stage === "source_check") {
           try {
@@ -234,12 +248,8 @@ export function sendCrossborderV2Dws({
               && Array.isArray(report.checks)) {
               evidence = { source_failures: report.checks.flatMap((check, index) => {
                 if (check.ok !== false) return [];
-                const text = String(check.error || "");
-                const failure = /visible source date/.test(text) ? "VISIBLE_DATE_MISMATCH"
-                  : /required evidence marker/.test(text) ? "EVIDENCE_MARKER_MISSING"
-                  : /ECONNRESET|ENOTFOUND|EAI_AGAIN/.test(text) ? "NETWORK_TRANSIENT"
-                  : /timeout|timed out/i.test(text) ? "TIMEOUT"
-                  : /HTTP (429|502|503|504)\b/.test(text) ? "HTTP_TRANSIENT" : "SOURCE_CHECK_FAILED";
+                const allowed = new Set(["SOURCE_TIMEOUT", "SOURCE_NETWORK_TRANSIENT", "SOURCE_HTTP_TRANSIENT", "SOURCE_HTTP_REJECTED", "VISIBLE_DATE_MISMATCH", "EVIDENCE_MARKER_MISSING", "SOURCE_CHECK_FAILED"]);
+                const failure = allowed.has(check.error_code) ? check.error_code : "SOURCE_CHECK_FAILED";
                 return [{ index, code: failure }];
               }) };
             }
@@ -248,8 +258,11 @@ export function sendCrossborderV2Dws({
         // Only read-only preflight can recover, and only before any send attempt.
         const prior = loadState(stateFile).dates[options.date]?.status;
         const failures = evidence.source_failures;
-        const sourceRecoverable = !failures || (failures.length > 0 && failures.every(item => ["NETWORK_TRANSIENT", "TIMEOUT", "HTTP_TRANSIENT"].includes(item.code)));
-        if (recover && options.live && transientCodes.has(code) && sourceRecoverable && attempt < 3 && !prior) {
+        const sourceRecoverable = Array.isArray(failures) && failures.length > 0
+          && failures.every(item => ["SOURCE_NETWORK_TRANSIENT", "SOURCE_TIMEOUT", "SOURCE_HTTP_TRANSIENT"].includes(item.code));
+        if (stage === "source_check" && sourceRecoverable) code = "NETWORK_TRANSIENT";
+        const recoverable = stage === "source_check" ? sourceRecoverable : transientCodes.has(code);
+        if (recover && options.live && recoverable && attempt < 3 && !prior) {
           record(stage, "RETRYING", attempt, code, evidence);
           const delay = attempt === 1 ? 5000 : 15000;
           if (budget() <= delay) {
@@ -264,6 +277,7 @@ export function sendCrossborderV2Dws({
       }
     }
   };
+  try {
   step("build", () => invoke("npm", ["run", "crossborder:v2:build", "--", "--file", briefFile], { cwd, env }));
   step("source_check", () => invoke("npm", ["run", "crossborder:v2:source-check", "--", "--file", briefFile], {
     cwd,
@@ -300,6 +314,7 @@ export function sendCrossborderV2Dws({
   }
 
   // Preflight recovery may have waited; do not overwrite a newer delivery/attempt.
+  guardState();
   state = loadState(stateFile);
   const latestStatus = String(state.dates[options.date]?.status || "").toUpperCase();
   if (latestStatus === "DELIVERED") {
@@ -313,7 +328,7 @@ export function sendCrossborderV2Dws({
   const idempotencyKey = `crossborder-v4-group-${options.date}`;
   state.dates[options.date] = {
     status: "ATTEMPTED",
-    attempted_at: new Date(now).toISOString(),
+    attempted_at: new Date().toISOString(),
     idempotency_key: idempotencyKey,
     target: targetGroupName,
   };
@@ -349,6 +364,7 @@ export function sendCrossborderV2Dws({
   appendFileSync(logFile, `\n- ${new Date(now).toISOString()}：\`[crossborder-v4:dws-group-delivered]\` date=${options.date} status=${delivery.status}\n`, "utf8");
   log(`[crossborder-v4:dws-group-delivered] date=${options.date} status=${delivery.status}`);
   return { status: delivery.status, duplicate: false };
+  } catch (error) { if (error.code === "ALREADY_DELIVERED") return duplicate(); throw error; }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {

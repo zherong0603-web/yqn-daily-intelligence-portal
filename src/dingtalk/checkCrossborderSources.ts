@@ -43,7 +43,7 @@ async function main(): Promise<void> {
     all_ok: result.all_ok,
     checked_count: result.checked_count,
     failed_count: result.failed_count,
-    failures: failed.map((check) => ({ url: check.url, error: check.error })),
+    failures: failed.map((check) => ({ url: check.url, error: check.error, error_code: check.error_code })),
   }, null, 2));
   if (readEnv("CROSSBORDER_V2_SOURCE_CHECK_STRICT") === "true" && failed.length > 0) {
     throw new Error(`Crossborder V2 blocked: ${failed.length} source checks failed`);
@@ -52,7 +52,7 @@ async function main(): Promise<void> {
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch((error) => {
-    console.error(error instanceof Error ? error.message : "Crossborder V2 source check failed");
+    console.error("Crossborder V2 source check failed; inspect the sanitized source report and stage journal");
     process.exit(1);
   });
 }

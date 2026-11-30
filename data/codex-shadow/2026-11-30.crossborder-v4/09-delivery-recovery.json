@@ -75,5 +75,124 @@
     "archiver_no_send": true,
     "no_new_continuation": true,
     "original_failure_not_rewritten_success": true
+  },
+  "prevent_recurrence_audit": {
+    "recorded_at": "2026-11-30T18:02:38+08:00",
+    "stage": "IMPLEMENTED_VERIFIED_PENDING_GIT",
+    "scope": "Shared source verification, dispatch safety and same-run completion rules only. No content changes, live execution, new schedule or historical continuation edits.",
+    "failure_evidence_limits": "The original root observation was aborted. A local deadline and a peer abort can both lose their causes at reader.read. The exact original cause remains unknown; no network/authentication diagnosis is asserted.",
+    "reproduction": {
+      "independent_root_cause_observer": "primary",
+      "transport": "In-memory request/Response stream; no DNS, socket or TLS connection",
+      "baseline": "Both local timeout and peer body abort produced a cause-free aborted; production verifier previously retained no structured code.",
+      "verified_after_fix": [
+        "Owned body deadline -> SOURCE_TIMEOUT",
+        "Peer aborted without owned timeout -> SOURCE_CHECK_FAILED",
+        "Typed certificate rejection wins over expired owned deadline",
+        "Incomplete/cyclic cause chain stops",
+        "Pinned response retains the owned signal after headers resolve",
+        "Fallback uses remaining deadline and cancellation; late success is rejected",
+        "Unknown fallback failure never borrows an expired timer as proof"
+      ],
+      "actual_harmless_child_timeout": "Real Node child with an interval was terminated by spawnSync timeout; fixed ETIMEDOUT, bounded return, raw sentinel excluded."
+    },
+    "red_green": [
+      {
+        "phase": "source/dedup/wait/raw-error regressions",
+        "red_failed": 13,
+        "red_passed": 64
+      },
+      {
+        "phase": "certificate failure at owned deadline",
+        "red_failed": 1,
+        "red_passed": 27
+      },
+      {
+        "phase": "actual backtick marker and invalid suffixes",
+        "red_failed": 3,
+        "red_passed": 58
+      },
+      {
+        "phase": "final full npm test including tsc",
+        "exit_code": 0,
+        "test_files_passed": 15,
+        "tests_passed": 167,
+        "tests_total": 167
+      }
+    ],
+    "full_no_live": {
+      "date": "2026-11-30",
+      "exit_code": 0,
+      "marker_verified": true,
+      "repeated_after_final_code_freeze": true,
+      "all_readonly_preflight_stages": true,
+      "original_delivery_artifact_bytes_restored": true,
+      "log_sha256": "14af408fe3f53de726588616e622654b3503026ec2c13ab29aa1db562a24809d"
+    },
+    "independent_reviews": [
+      {
+        "reviewer": "primary",
+        "role": "root cause and deadline contract",
+        "result": "PASS",
+        "scope": "Eight harmless offline contract probes; not a real TLS connection"
+      },
+      {
+        "reviewer": "research",
+        "role": "security Red Team",
+        "reviewed_at": "2026-11-30T18:00:51+08:00",
+        "result": "PASS",
+        "scope": "Read-only diff and fixed SHA; did not rerun npm/live/Git"
+      },
+      {
+        "reviewer": "copy_review",
+        "role": "independent code audit",
+        "reviewed_at": "2026-11-30T18:00:52+08:00",
+        "result": "PASS",
+        "related_tests_passed": 89,
+        "related_tests_total": 89
+      },
+      {
+        "reviewer": "root",
+        "role": "parent final read-only diff and independent full regression",
+        "result": "PASS",
+        "tests_passed": 167,
+        "tests_total": 167,
+        "typecheck": "PASS",
+        "scope": "Actual parent review after marker repair; no production sending"
+      }
+    ],
+    "reviewed_file_sha256": {
+      "src/dingtalk/buildSellerProblemBrief.ts": "6cbd042b232a2f105013affa7e16ee1957e37f93beec7605b0ec4c5c221d569c",
+      "src/dingtalk/checkCrossborderSources.ts": "35edb075e9f810c7b688c3c4dcb092240a79645831ea0823beee9b5f24d009ae",
+      "src/dingtalk/crossborderV2.test.ts": "1ecc98eb69063d8780541b61ac5839b401207a4968e2e7285bf9e4a1bf5a410b",
+      "scripts/sendCrossborderV2Dws.mjs": "4ed740a13bf4787933f7d329071ec4559939d14540be9bc7875f4d72739aa03a",
+      "scripts/sendCrossborderV2Dws.test.mjs": "5f9431548a5c1d4fae3f1835245e901f7323b9bfdd6c43bcd480ce2e618c4443",
+      "docs/automation/工作日晨报执行规则.md": "6d8530d3852815d8481ebe5ef16b8ad2c0442a06147885c5f76e410bb4de7de7"
+    },
+    "same_run_supervision": {
+      "observer": "root",
+      "existing_automation_prompt_saved_and_readback_verified_by_root": true,
+      "original_14_30_schedule_same_thread_active_preserved": true,
+      "new_schedule_created": false,
+      "scope_limit": "Saving the prompt and verifying code do not prove tomorrow delivery. The next actual same-run sender/receipt/full-readback/Git terminal results must be checked in the current chat; failures must be reported without waiting for the user."
+    },
+    "safety": {
+      "max_presend_attempts": 3,
+      "backoff_seconds": [
+        5,
+        15
+      ],
+      "dispatch_budget_seconds": 300,
+      "live_send_repeated": false,
+      "send_and_receipt_retry": false,
+      "attempted_blocks_retry": true,
+      "delivered_and_exact_marker_skip_before_expensive_checks": true,
+      "dry_run_still_executes_full_preflight": true,
+      "unknown_tls_ssrf_date_marker_failures_terminal": true,
+      "raw_child_output_not_persisted_or_used_for_network_classification": true,
+      "original_six_dirty_files_unchanged": true,
+      "historical_11_13_not_modified": true
+    },
+    "remaining_validation": "Next scheduled production must prove actual on-time delivery, complete readback and remote receipt archive. External service/network availability is not guaranteed."
   }
 }

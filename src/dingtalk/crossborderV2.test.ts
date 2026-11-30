@@ -213,3 +213,44 @@ describe("Crossborder V2 brief guardrails", () => {
     expect(checks[0]!.url).toBe("https://127.0.0.1/private");
   });
 });
+
+
+describe("source transport failure provenance", () => {
+  function oneSource() {
+    const brief = validateCrossborderV2Brief(sample).brief!;
+    return { ...brief, signals: [{ ...brief.signals[0]!, evidence: [brief.signals[0]!.evidence[0]!] }] };
+  }
+  it("retains the locally owned deadline when body read loses its abort cause", async () => {
+    const fetchBody = async (_url: unknown, init?: RequestInit) => new Response(new ReadableStream({
+      start(controller) { init!.signal!.addEventListener("abort", () => controller.error(new Error("aborted")), { once: true }); },
+    }));
+    const [check] = await verifyCrossborderV2Sources(oneSource(), fetchBody as typeof fetch, { timeoutMs: 15 });
+    expect(check).toMatchObject({ ok: false, error_code: "SOURCE_TIMEOUT" });
+  });
+  it.each([
+    [new Error("aborted"), "SOURCE_CHECK_FAILED"],
+    [Object.assign(new Error("timed out FAKE_PRIVATE"), { code: "CERT_HAS_EXPIRED" }), "SOURCE_CHECK_FAILED"],
+    [Object.assign(new Error("FAKE_PRIVATE"), { code: "ECONNRESET" }), "SOURCE_NETWORK_TRANSIENT"],
+  ])("classifies typed transport without trusting error text", async (failure, code) => {
+    const fetchBody = async () => new Response(new ReadableStream({ start(controller) { controller.error(failure); } }));
+    const [check] = await verifyCrossborderV2Sources(oneSource(), fetchBody as typeof fetch);
+    expect(check).toMatchObject({ ok: false, error_code: code });
+    expect(JSON.stringify(check)).not.toContain("FAKE_PRIVATE");
+  });
+  it.each([429, 502, 503, 504])("uses actual HTTP status %s, never text, for retry evidence", async status => {
+    const [check] = await verifyCrossborderV2Sources(oneSource(), (async () => new Response("", { status })) as typeof fetch);
+    expect(check).toMatchObject({ ok: false, error_code: "SOURCE_HTTP_TRANSIENT" });
+  });
+});
+
+
+it("keeps a typed certificate rejection terminal even at the local deadline", async () => {
+  const brief = validateCrossborderV2Brief(sample).brief!;
+  const one = { ...brief, signals: [{ ...brief.signals[0]!, evidence: [brief.signals[0]!.evidence[0]!] }] };
+  const transport = async (_url: unknown, init?: RequestInit) => new Response(new ReadableStream({ start(controller) {
+    init!.signal!.addEventListener("abort", () => controller.error(Object.assign(new Error("FAKE_TLS timed out"), { code: "CERT_HAS_EXPIRED" })), { once: true });
+  } }));
+  const [check] = await verifyCrossborderV2Sources(one, transport as typeof fetch, { timeoutMs: 15 });
+  expect(check).toMatchObject({ ok: false, error_code: "SOURCE_CHECK_FAILED" });
+  expect(JSON.stringify(check)).not.toContain("FAKE_TLS");
+});

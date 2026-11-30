@@ -282,7 +282,7 @@ describe("Crossborder V2 DWS delivery", () => {
       execute,
       log: vi.fn(),
     })).toThrow(/prior group attempt has no verified delivery/);
-    expect(execute).toHaveBeenCalledTimes(2);
+    expect(execute).toHaveBeenCalledTimes(0);
   });
 });
 
@@ -320,7 +320,7 @@ describe("dispatch failure evidence and safe pre-send recovery", () => {
       if (args.includes("crossborder:v2:source-check")) {
         writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({
           date, checked_at: new Date().toISOString(), all_ok: false, failed_count: 1, checks: [{ ok: true }, { ok: false,
-            url: "https://example.com/private?hidden=value", error: "visible source date does not match published_at" }] }));
+            error_code: "VISIBLE_DATE_MISMATCH", url: "https://example.com/private?hidden=value", error: "visible source date does not match published_at" }] }));
         throw new Error("process failed");
       }
       return normal(command, args);
@@ -333,7 +333,12 @@ describe("dispatch failure evidence and safe pre-send recovery", () => {
   it("recovers a transient source failure before sending once", () => {
     const { directory, date } = fixture(); let checks = 0; let sends = 0;
     const execute = (command, args) => {
-      if (args.includes("crossborder:v2:source-check") && ++checks < 3) throw Object.assign(new Error("network"), { code: "ECONNRESET" });
+      if (args.includes("crossborder:v2:source-check") && ++checks < 3) {
+        writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({ date,
+          checked_at: new Date().toISOString(), checks: [{ ok: false, error_code: "SOURCE_NETWORK_TRANSIENT" }] }));
+        throw new Error("fixed process failure");
+      }
+      if (args.includes("crossborder:v2:source-check")) writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({ date, all_ok: true, failed_count: 0 }));
       if (args.includes("+messages-send")) sends++;
       return normal(command, args);
     };
@@ -344,7 +349,10 @@ describe("dispatch failure evidence and safe pre-send recovery", () => {
   it("stops bounded transient recovery without writing ATTEMPTED", () => {
     const { directory, date } = fixture(); let checks = 0;
     const execute = (command, args) => {
-      if (args.includes("crossborder:v2:source-check")) { checks++; throw Object.assign(new Error("network"), { code: "ETIMEDOUT" }); }
+      if (args.includes("crossborder:v2:source-check")) { checks++;
+        writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({ date,
+          checked_at: new Date().toISOString(), checks: [{ ok: false, error_code: "SOURCE_TIMEOUT" }] }));
+        throw new Error("fixed process failure"); }
       return normal(command, args);
     };
     expect(() => sendCrossborderV2Dws(options(directory, date, execute))).toThrow();
@@ -413,7 +421,7 @@ describe("dispatch failure evidence and safe pre-send recovery", () => {
     const execute = (command, args) => {
       if (args.includes("crossborder:v2:source-check") && ++checks < 3) {
         writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({
-          date, checked_at: new Date().toISOString(), checks: [{ ok: false, error: `HTTP ${http}` }] }));
+          date, checked_at: new Date().toISOString(), checks: [{ ok: false, error_code: "SOURCE_HTTP_TRANSIENT", error: `HTTP ${http}` }] }));
         return runDispatchCommand(process.execPath, ["-e", `console.error("HTTP ${http}");process.exit(1)`]);
       }
       if (args.includes("crossborder:v2:source-check")) writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({ date, all_ok: true, failed_count: 0 }));
@@ -453,4 +461,116 @@ it("keeps real failed child output out of the thrown error", () => {
   } catch (error) { failure = error; }
   expect(failure).toBeInstanceOf(Error);
   expect(failure.message).not.toMatch(/FAKE_SENSITIVE_VALUE|PRIVATE_CATEGORY/);
+});
+
+
+describe("early dedup and structured source recovery", () => {
+  const now = new Date("2026-11-02T08:00:00Z");
+  function state(directory, date, status) {
+    mkdirSync(path.join(directory, "logs", "automation"), { recursive: true });
+    writeFileSync(path.join(directory, "logs", "automation", ".crossborder-v4-dws-group-state.json"), JSON.stringify({ dates: { [date]: { status } } }));
+  }
+  it.each(["DELIVERED", "ATTEMPTED"])("checks %s before any expensive or external call", status => {
+    const { directory, date } = fixture(); state(directory, date, status);
+    const execute = vi.fn(() => { throw new Error("must not run"); });
+    const call = () => sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory, now, execute, log: vi.fn() });
+    if (status === "DELIVERED") expect(call().duplicate).toBe(true);
+    else expect(call).toThrow(/prior group attempt/);
+    expect(execute).not.toHaveBeenCalled();
+  });
+  it("does not infer a transient network from arbitrary child stderr", () => {
+    let failure;
+    try { runDispatchCommand(process.execPath, ["-e", 'console.error("certificate failed; note says timed out");process.exit(1)']); } catch (error) { failure = error; }
+    expect(failure?.code).not.toBe("NETWORK_TRANSIENT");
+  });
+  it.each(["DELIVERED", "ATTEMPTED"])("rechecks %s after waiting before another source operation", status => {
+    const { directory, date } = fixture(); let checks = 0;
+    const execute = (_command, args) => {
+      if (args.includes("crossborder:v2:source-check")) {
+        checks++;
+        writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({ date,
+          checked_at: new Date().toISOString(), checks: [{ ok: false, error_code: "SOURCE_TIMEOUT" }] }));
+        throw Object.assign(new Error("failed"), { code: "ETIMEDOUT" });
+      }
+      return "";
+    };
+    const call = () => sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory, now, execute,
+      wait: () => state(directory, date, status), log: vi.fn() });
+    if (status === "DELIVERED") expect(call().duplicate).toBe(true); else expect(call).toThrow(/prior group attempt/);
+    expect(checks).toBe(1);
+  });
+  it("kills a genuinely timed-out harmless child without preserving its output", () => {
+    const start = performance.now(); let failure;
+    try { runDispatchCommand(process.execPath, ["-e", 'process.stderr.write("FAKE_PRIVATE");setInterval(()=>{},1000)'], { timeout: 30 }); } catch (error) { failure = error; }
+    expect(performance.now() - start).toBeLessThan(1500);
+    expect(failure?.code).toBe("ETIMEDOUT");
+    expect(String(failure)).not.toContain("FAKE_PRIVATE");
+  });
+});
+
+
+describe("fresh structured source report is mandatory for recovery", () => {
+  it.each(["missing", "old", "future", "wrong_date", "unknown", "mixed"])("does not retry %s source evidence", variant => {
+    const { directory, date } = fixture(); let calls = 0;
+    const execute = (_command, args) => {
+      if (args.includes("crossborder:v2:source-check")) {
+        calls++;
+        const checks = [{ ok: false, error_code: variant === "unknown" ? "arbitrary" : "SOURCE_TIMEOUT" }];
+        if (variant === "mixed") checks.push({ ok: false, error_code: "VISIBLE_DATE_MISMATCH" });
+        if (variant !== "missing") writeFileSync(path.join(directory, "data", "codex-shadow", `${date}.source-checks.json`), JSON.stringify({
+          date: variant === "wrong_date" ? "2026-11-01" : date,
+          checked_at: new Date(Date.now() + (variant === "old" ? -60000 : variant === "future" ? 60000 : 0)).toISOString(), checks,
+        }));
+        throw Object.assign(new Error("aborted timed out"), { code: "ECONNRESET" });
+      }
+      return "";
+    };
+    expect(() => sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory,
+      now: new Date("2026-11-02T08:00:00Z"), execute, wait: vi.fn(), log: vi.fn() })).toThrow();
+    expect(calls).toBe(1);
+    expect(() => readFileSync(path.join(directory, "logs", "automation", ".crossborder-v4-dws-group-state.json"))).toThrow();
+  });
+});
+
+
+it("skips an exact delivered marker with no state before reading artifacts", () => {
+  const { directory, date } = fixture();
+  mkdirSync(path.join(directory, "logs", "automation"), { recursive: true });
+  writeFileSync(path.join(directory, "logs", "automation", "yqn-2.md"), `[crossborder-v4:dws-group-delivered] date=${date} status=DELIVERED\n`);
+  const execute = vi.fn(() => { throw new Error("must not run"); });
+  expect(sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory,
+    now: new Date("2026-11-02T08:00:00Z"), execute, log: vi.fn() }).duplicate).toBe(true);
+  expect(execute).not.toHaveBeenCalled();
+});
+it("does not overwrite an unknown state appearing in the last lookup", () => {
+  const { directory, date } = fixture(); let sends = 0;
+  const file = path.join(directory, "logs", "automation", ".crossborder-v4-dws-group-state.json");
+  const execute = (_command, args) => {
+    if (args[0] === "auth") return JSON.stringify({ authenticated: true, token_valid: true });
+    if (args.includes("search")) {
+      writeFileSync(file, JSON.stringify({ dates: { [date]: { status: "UNKNOWN" } } }));
+      return groupLookupOutput;
+    }
+    if (args.includes("+messages-send")) sends++;
+    return "";
+  };
+  expect(() => sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory,
+    now: new Date("2026-11-02T08:00:00Z"), execute, log: vi.fn() })).toThrow(/unrecognized prior/);
+  expect(sends).toBe(0);
+  expect(JSON.parse(readFileSync(file, "utf8")).dates[date].status).toBe("UNKNOWN");
+});
+
+it.each([
+  ["`[crossborder-v4:dws-group-delivered]` date=2026-11-02 status=DELIVERED", true],
+  ["[crossborder-v4:dws-group-delivered] date=2026-11-02 status=DELIVERED2", false],
+  ["[crossborder-v4:dws-group-delivered] date=2026-11-02 status=DELIVEREDfoo", false],
+])("recognizes only a complete production delivery marker: %s", (marker, delivered) => {
+  const { directory, date } = fixture();
+  mkdirSync(path.join(directory, "logs", "automation"), { recursive: true });
+  writeFileSync(path.join(directory, "logs", "automation", "yqn-2.md"), marker);
+  const execute = vi.fn(() => { throw new Error("expected build"); });
+  const call = () => sendCrossborderV2Dws({ argv: ["node", "send", "--date", date, "--live"], cwd: directory,
+    now: new Date("2026-11-02T08:00:00Z"), execute, log: vi.fn() });
+  if (delivered) { expect(call().duplicate).toBe(true); expect(execute).not.toHaveBeenCalled(); }
+  else { expect(call).toThrow("expected build"); expect(execute).toHaveBeenCalledTimes(1); }
 });
