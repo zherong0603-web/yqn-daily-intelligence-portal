@@ -80,7 +80,7 @@
   "delivery_status": "BLOCKED_PRE_SEND",
   "delivery_failure": {
     "date": "2026-12-01",
-    "checked_at": "2026-12-01T16:00:03+08:00",
+    "checked_at": "2026-12-01T16:01:59+08:00",
     "status": "BLOCKED_PRE_SEND",
     "reason": "正式命令或送达核验未通过，详见白名单阶段证据",
     "attempt_state": null,
@@ -92,70 +92,70 @@
     "source_failures": [],
     "stage_events": [
       {
-        "checked_at": "2026-12-01T08:00:00.213000+00:00",
+        "checked_at": "2026-12-01T08:01:57.136000+00:00",
         "stage": "build",
         "status": "STARTED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:00.582000+00:00",
+        "checked_at": "2026-12-01T08:01:57.375000+00:00",
         "stage": "build",
         "status": "PASSED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:00.583000+00:00",
+        "checked_at": "2026-12-01T08:01:57.376000+00:00",
         "stage": "source_check",
         "status": "STARTED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:02.847000+00:00",
+        "checked_at": "2026-12-01T08:01:58.811000+00:00",
         "stage": "source_check",
         "status": "PASSED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:02.847000+00:00",
+        "checked_at": "2026-12-01T08:01:58.811000+00:00",
         "stage": "artifacts",
         "status": "STARTED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:02.848000+00:00",
+        "checked_at": "2026-12-01T08:01:58.812000+00:00",
         "stage": "artifacts",
         "status": "PASSED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:02.849000+00:00",
+        "checked_at": "2026-12-01T08:01:58.814000+00:00",
         "stage": "authentication",
         "status": "STARTED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:03.057000+00:00",
+        "checked_at": "2026-12-01T08:01:59.031000+00:00",
         "stage": "authentication",
         "status": "PASSED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:03.058000+00:00",
+        "checked_at": "2026-12-01T08:01:59.031000+00:00",
         "stage": "group_lookup",
         "status": "STARTED",
         "attempt": 1,
         "source_failures": []
       },
       {
-        "checked_at": "2026-12-01T08:00:03.973000+00:00",
+        "checked_at": "2026-12-01T08:01:59.509000+00:00",
         "stage": "group_lookup",
         "status": "FAILED",
         "attempt": 1,

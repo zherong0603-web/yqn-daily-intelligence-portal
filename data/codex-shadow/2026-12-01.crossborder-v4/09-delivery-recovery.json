@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T16:00:57.447588+08:00",
+  "initial_failure_stage": "group_lookup",
+  "initial_failure_code": "CHECK_FAILED",
+  "initial_attempt_state": null,
+  "root_cause": null,
+  "fresh_read_only_group_lookup": {
+    "exit_code": 0,
+    "exact_count": 1
+  },
+  "strict_sources": "PASS",
+  "complete_dry_run": "PASS",
+  "recovery_policy": "Revalidate on original dispatch; at most one recovery of an unsent item."
+}
