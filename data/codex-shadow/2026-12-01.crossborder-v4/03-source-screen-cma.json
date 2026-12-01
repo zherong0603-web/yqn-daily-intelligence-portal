@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T06:38:27.027Z",
+  "all_ok": false,
+  "checked_count": 2,
+  "failed_count": 2,
+  "checks": [
+    {
+      "url": "https://stusupplychain.com/amp/insights/china-to-mexico-shipping-2027-amx-gri-customs.html",
+      "ok": false,
+      "matched_number": null,
+      "matched_date": null,
+      "matched_markers": [],
+      "error": "visible source date does not match published_at",
+      "error_code": "VISIBLE_DATE_MISMATCH"
+    },
+    {
+      "url": "https://www.cma-cgm.com/news/5705/rate-announcement-from-asia-to-latin-america",
+      "ok": false,
+      "matched_number": null,
+      "matched_date": null,
+      "matched_markers": [],
+      "error": "HTTP 403",
+      "error_code": "SOURCE_HTTP_REJECTED"
+    }
+  ]
+}

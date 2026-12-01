@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T06:41:00.527Z",
+  "all_ok": false,
+  "checked_count": 2,
+  "failed_count": 1,
+  "checks": [
+    {
+      "url": "https://dataportuaria.com/es/internacional/naviera/maersk-ajusta-tarifas-de-servicios-de-reserva-de-exportacion-obk-a-partir-de-enero-de-2027-98b7f5",
+      "ok": false,
+      "matched_number": null,
+      "matched_date": null,
+      "matched_markers": [],
+      "error": "HTTP 429",
+      "error_code": "SOURCE_HTTP_TRANSIENT"
+    },
+    {
+      "url": "https://www.maersk.com/news/articles/2026/11/30/booking-services-export-obk-update-jan-2027",
+      "ok": true,
+      "matched_number": "136",
+      "matched_date": "30 Nov 2026",
+      "matched_markers": [
+        "30 Nov 2026",
+        "1st-January-2027",
+        "68",
+        "136",
+        "last container gate-in",
+        "1st vessel ETD"
+      ]
+    }
+  ]
+}

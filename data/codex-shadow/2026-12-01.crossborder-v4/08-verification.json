@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-01",
+  "checked_at": "2026-12-01T14:48:19+08:00",
+  "freeze": {
+    "date": "2026-12-01",
+    "version": "v9",
+    "frozen_at": "2026-12-01T14:48:13+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v9.md",
+    "reviewed_sha256": "55cb059bc4cabb3525ec31799845df2e101615c10a672f376ae023db6501c5fc",
+    "delivery_sha256": "55cb059bc4cabb3525ec31799845df2e101615c10a672f376ae023db6501c5fc",
+    "input_derivation": "v9已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-01",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 110.5,
+      "b": 109.9
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-01T06:48:15.663Z"
+  },
+  "source": {
+    "date": "2026-12-01",
+    "checked_at": "2026-12-01T06:48:17.337Z",
+    "all_ok": true,
+    "checked_count": 1,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://www.maersk.com/news/articles/2026/11/30/booking-services-export-obk-update-jan-2027",
+        "ok": true,
+        "matched_number": "136",
+        "matched_date": "30 Nov 2026",
+        "matched_markers": [
+          "30 Nov 2026",
+          "1st-January-2027",
+          "68",
+          "136",
+          "last container gate-in",
+          "1st vessel ETD"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v4.md",
+      "reviewed_file": "02-editor-cut-v6.md",
+      "review_file_sha256": "002d7bfc4c52fbd0842bdfe70818d0199dccdde114e66719a071266671e61a05",
+      "reviewed_file_sha256": "899b1413953653659875f2b860021fecfcf8f2edb970248ecb4a0c287d971764"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v5.md",
+      "reviewed_file": "05-final-candidate-v7.md",
+      "review_file_sha256": "ac598f559e78655a993637b29dd51f448956bcb81ea484b53bb9f28967f8a874",
+      "reviewed_file_sha256": "cbabb702bdfe7ec5841317971946c2c0819afc8394c59b3e1333b2af687c7c2e"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v9.md",
+      "reviewed_file": "05-final-candidate-v9.md",
+      "review_file_sha256": "d1dbd39344ba2b3793f838ca8f0bc413dfe9fc545f29b9571ea8126772058ca4",
+      "reviewed_file_sha256": "55cb059bc4cabb3525ec31799845df2e101615c10a672f376ae023db6501c5fc"
+    }
+  ],
+  "input_sha256": "f0af0f19dd7af191a72282a683e46adab6aa31850383284fc7e91fc0bb8915db",
+  "delivery_status": "BLOCKED_PRE_SEND",
+  "delivery_failure": {
+    "date": "2026-12-01",
+    "checked_at": "2026-12-01T16:00:03+08:00",
+    "status": "BLOCKED_PRE_SEND",
+    "reason": "正式命令或送达核验未通过，详见白名单阶段证据",
+    "attempt_state": null,
+    "idempotency_key": "crossborder-v4-group-2026-12-01",
+    "target": "跨境咨询每日内容",
+    "automatic_resend": false,
+    "failure_stage": "group_lookup",
+    "failure_code": "CHECK_FAILED",
+    "source_failures": [],
+    "stage_events": [
+      {
+        "checked_at": "2026-12-01T08:00:00.213000+00:00",
+        "stage": "build",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:00.582000+00:00",
+        "stage": "build",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:00.583000+00:00",
+        "stage": "source_check",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:02.847000+00:00",
+        "stage": "source_check",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:02.847000+00:00",
+        "stage": "artifacts",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:02.848000+00:00",
+        "stage": "artifacts",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:02.849000+00:00",
+        "stage": "authentication",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:03.057000+00:00",
+        "stage": "authentication",
+        "status": "PASSED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:03.058000+00:00",
+        "stage": "group_lookup",
+        "status": "STARTED",
+        "attempt": 1,
+        "source_failures": []
+      },
+      {
+        "checked_at": "2026-12-01T08:00:03.973000+00:00",
+        "stage": "group_lookup",
+        "status": "FAILED",
+        "attempt": 1,
+        "code": "CHECK_FAILED",
+        "source_failures": []
+      }
+    ]
+  }
+}

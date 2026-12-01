@@ -1,0 +1,173 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-01",
+  "title": "跨境早知道 V4｜12月1日",
+  "summary": "马士基2027年出口订舱服务费更新。中国发美国的卖家可在今天逐柜核箱型、计价日和报价含项，再定1月补货预算。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先核24小时，再扩至72小时。主稿为11月30日新发布的马士基官告，2027年1月1日生效直至另行通知。独立转载预筛HTTP429，作为研究线索留档，未用于主稿事实。"
+  },
+  "editorial": {
+    "theme": "给美国仓补货，同一张报价的订舱费该填哪档？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "中国发美国，马士基订舱费该填68还是136美元",
+        "published_at": "2026-11-30",
+        "source_url": "https://www.maersk.com/news/articles/2026/11/30/booking-services-export-obk-update-jan-2027",
+        "score": {
+          "relevance": 35,
+          "money_impact": 26,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 95
+        },
+        "decision": "selected",
+        "reason": "11月30日船司公告，今天可拿首批1月发美报价逐柜核箱型、计价日与订舱服务费是否已含。"
+      },
+      {
+        "region": "us",
+        "title": "美国TikTok发货宽限按接单日分档",
+        "published_at": "2026-11-30",
+        "source_url": "https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 14,
+          "hook_potential": 8,
+          "timeliness": 10,
+          "total": 94
+        },
+        "decision": "rejected",
+        "reason": "可按订单后台期限排仓，11月15日正刊已讲相同分档与排单动作，重复。11月30日页面更新不当作新规首次发布。"
+      },
+      {
+        "region": "mexico",
+        "title": "达飞亚洲至墨西哥短约按装货日调整",
+        "published_at": "2026-11-29",
+        "source_url": "https://stusupplychain.com/amp/insights/china-to-mexico-shipping-2027-amx-gri-customs.html",
+        "score": {
+          "relevance": 35,
+          "money_impact": 30,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 99
+        },
+        "decision": "rejected",
+        "reason": "日期与适用范围人工核实，官页严格检查HTTP 403且报道日期未能通过机器匹配，退出主稿。"
+      },
+      {
+        "region": "mexico",
+        "title": "赫伯罗特远东至墨西哥西岸运价",
+        "published_at": "2026-11-29",
+        "source_url": "https://www.phaata.com/en/logistics-market/hapag-lloyd-announces-gri-on-far-east-latin-america-trade-from-december-2026-62508.html",
+        "score": {
+          "relevance": 34,
+          "money_impact": 29,
+          "concrete_evidence": 15,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 95
+        },
+        "decision": "rejected",
+        "reason": "可核订舱与产品报价；该船司计价节点与达飞不同，官单页未显示公告日，双船司加进90秒容易误导。"
+      },
+      {
+        "region": "europe",
+        "title": "MSC欧洲短海12月7日按提单日计费",
+        "published_at": "2026-11-29",
+        "source_url": "https://www.amz123.com/kx/Tj85a2Xc",
+        "score": {
+          "relevance": 30,
+          "money_impact": 27,
+          "concrete_evidence": 15,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 89
+        },
+        "decision": "rejected",
+        "reason": "指定欧洲短海航线可核预计提单日与柜数，原文只适用于所列航段，不能套用亚洲直发墨西哥。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "模板字段，须实际三审通过后才可发布。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "中国发美国，马士基订舱费该填68还是136美元",
+      "what_happened": "马士基11月30日发布出口订舱服务费OBK调整，2027年1月1日起至另行通知。本期取中国始发、目的地美国的补货场景；官表中国至全球，标准柜68美元、所列开顶和框架特种柜136美元。",
+      "numbers": [
+        "标准柜68美元/柜",
+        "所列特种柜136美元/柜",
+        "假设两类各一柜204美元"
+      ],
+      "effective_at": "公告2026-11-30；2027-01-01生效，未注明时区、时刻或统一卖家订舱截止。FMC非Spot看最后一柜进场，Spot看订舱确认时第一船计划离港。",
+      "affected_sellers": "马士基承运、中国始发至美国的整柜补货卖家。费率按起运地查中国一行，不能拿美国始发行；标准和特种按官方箱型代码。",
+      "money_impact": "公告订舱服务费标准柜每柜68美元，所列特种柜每柜136美元；核报价含项和正确档位，不声称相较旧价增加68或136美元。",
+      "calculation": {
+        "basis": "假设1个标准柜和1个合资格开顶柜均适用新价、报价未包含此项且按列示价计费。",
+        "formula": "1 × 68美元 + 1 × 136美元 = 204美元",
+        "result": "假设需单列预留204美元订舱服务费，不含海运、码头、燃油、当地及其他费用，不是实际账单。"
+      },
+      "action": "今天拿书面报价和工厂装柜计划，已有订舱确认的票一起对。按箱型代码分行，记承运人、始发地、柜数、产品与合约、计价日与时区、单价和已含项。信息未定标待核并单列可能费用，实际节点可核后确认。计价后按箱型汇总确认未含金额，按同口径比账单。",
+      "evidence": [
+        {
+          "title": "Maersk Booking Services Export OBK update 2027",
+          "url": "https://www.maersk.com/news/articles/2026/11/30/booking-services-export-obk-update-jan-2027",
+          "source_type": "official",
+          "published_at": "2026-11-30",
+          "checked_at": "2026-12-01T06:40:57.543059Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "30 Nov 2026",
+            "1st-January-2027",
+            "68",
+            "136",
+            "last container gate-in",
+            "1st vessel ETD"
+          ],
+          "supports": "11月30日新官宣同时提供当前信号及原始定价依据。官表列中国行、箱型、两档公示费率，以及FMC/non-FMC非Spot和Spot各计价日。未标时区、统一卖家截止或较旧费率增量。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "订舱费，哪一档？",
+    "b": "68还是136？"
+  },
+  "voiceover_body": "1月1日起，马士基中国发美国的海运订舱费调整，先核补货报价。标准柜68美元，公告列的特种柜136美元。\n\n这是每柜公示价。今天先拿货代书面报价和工厂装柜计划，已有订舱确认的票一起对。先查三栏：始发地、箱型、海运总报价是否已经含了订舱服务费。普通干柜看标准档，开顶柜和框架柜按表里的代码核特种档。冷藏箱也可能列在标准档，按公告里的箱型代码找。\n\n最容易漏的是计价日。比如十二月就订舱，美线这票如果走受美国海事监管的非即期合同，公告看最后一个柜哪天进场。走马士基即期订舱，公告看订舱确认时第一条船的预计离港日。让货代写明你这票用哪个计价日。这票该用的日期没确定，就先标待核，估算只列预算风险。\n\n假设同一票一个标准柜、一个符合公告的开顶柜，两柜都按新表、报价还没含订舱费，先预留204美元。已经含的别再加。今天先核准备进一月预算的柜子。有更新报价，再和账单对这一行，海运费和码头费另对。别光为订舱费换柜，工厂装得下、绑得住，再谈替代箱型。\n\n承运人不同、这个计价日还在旧费率期间，或报价已明确正确含费，先不用按这张新表另加。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "公告11/30，生效1/1，官页未给钟点和时区；卖家实际订舱/进场截止由承运人和船期决定。",
+    "中国行按始发地，文中聚焦中国至美国，不套美国始发费率；开顶/框架为官方所列型号。",
+    "FMC非Spot看最后一个柜进场。非FMC非Spot看订舱确认时首段水运计划离港日。Spot看订舱确认时第一船ETD。报价与适用运价的偏离可能受已备案服务合同或修订约束，临界票向承运人书面核。",
+    "68与136为公示订舱服务费，不当作涨幅。两柜204是假设，已含不重复，实际账单另核。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-01T06:40:57.543059Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-01T16:00:00+08:00"
+  }
+}
