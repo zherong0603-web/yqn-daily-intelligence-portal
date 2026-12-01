@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "start_date": "2026-12-01",
+  "target_periods": 5,
+  "policy": {
+    "model": "gpt-6.2-sol",
+    "default_effort": "medium",
+    "content_final_effort": "high",
+    "complex_exception_effort": "high"
+  },
+  "configuration_evidence": {
+    "recorded_at": "2026-12-01T11:14:56+08:00",
+    "observer": "root",
+    "primary_thread": {
+      "requested_model": "gpt-6.2-sol",
+      "requested_effort": "medium",
+      "observed_saved_thread_config": {
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "medium",
+        "source": "Root read-only exact persisted thread fields after supported same-thread configuration call"
+      },
+      "observed_production_runtime": null
+    },
+    "independent_high_audit": {
+      "requested_model": "gpt-6.2-sol",
+      "requested_effort": "high",
+      "fork_turns": "none",
+      "observed_saved_config": {
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "high"
+      },
+      "observed_maintenance_turn_context": {
+        "model": "gpt-6.2-sol",
+        "effort": "high"
+      },
+      "counts_as_production_period": false
+    },
+    "automation": {
+      "existing_prompt_appended_and_exact_readback_verified_by_root": true,
+      "original_14_30_schedule_preserved": true,
+      "same_thread_preserved": true,
+      "status_active_verified": true,
+      "new_task_created": false,
+      "unsupported_model_fields_rejected_without_write": true
+    },
+    "limits": "Saved main-thread settings are verified. The next production runtime is not yet observed. A high-effort maintenance audit is not a production period. Quota and monetary savings are not established."
+  },
+  "expected_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+  ],
+  "missing_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05"
+  ],
+  "overdue_missing_dates": [],
+  "entries": [],
+  "evaluation_ready": false,
+  "evaluation": null,
+  "last_checked_at": "2026-12-01T03:14:56.568Z"
+}

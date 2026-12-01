@@ -9,3 +9,6 @@ _pages/
 logs/
 data/codex-shadow/.seller-send-state.json
 .yqn-primary-executor-id
+# Local model trial usage and subscription measurements stay private.
+data/codex-shadow/*.crossborder-v4/17-model-evidence.json
+data/codex-shadow/*.crossborder-v4/18-model-measurement.json
