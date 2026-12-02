@@ -1,0 +1,192 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-02",
+  "title": "跨境早知道 V4｜12月2日",
+  "summary": "美国仓圣诞交寄别照抄12月17日。按邮编、计划交寄时点查询，再倒推出仓库接单截止和加急价差。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先查24小时候选，再扩至72小时核USPS 11/30地区官方提醒。两份地区提醒直核事实；9/22全国原公告为人工补充来源，严格预筛机器日期不匹配留痕。"
+  },
+  "editorial": {
+    "theme": "圣诞订单，为什么仓库截单要早于邮局交寄？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "圣诞单想在25日前送到，USPS推荐日期要倒推仓库截单",
+        "published_at": "2026-11-30",
+        "source_url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130ma-no-grandma-left-behind-in-sacramento.htm",
+        "score": {
+          "relevance": 35,
+          "money_impact": 28,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 9,
+          "total": 96
+        },
+        "decision": "selected",
+        "reason": "11月30日官方提醒可核三种包裹产品；今天可按邮编、实际揽收和拣包时间倒推仓库关单，避免把交寄日期写成下单承诺。"
+      },
+      {
+        "region": "us",
+        "title": "美区TikTok高价子订单按两档核类目费",
+        "published_at": "2026-12-01",
+        "source_url": "https://easytiktok.com/us/news/high-value-referral-fee-promotion-q4-2026",
+        "score": {
+          "relevance": 30,
+          "money_impact": 26,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 90
+        },
+        "decision": "rejected",
+        "reason": "可核高价子订单的类目和结算明细。只涉及符合条件的高客单类目，部分检索索引仍呈现旧版，独立保留版本核对，不混仓库交寄。"
+      },
+      {
+        "region": "us",
+        "title": "Adobe网一移动端消费额占比59%",
+        "published_at": "2026-12-01",
+        "source_url": "https://news.adobe.com/news/downloads/pdfs/2026/12/adobe-cyber-week-recap.pdf",
+        "score": {
+          "relevance": 30,
+          "money_impact": 22,
+          "concrete_evidence": 15,
+          "hook_potential": 7,
+          "timeliness": 10,
+          "total": 84
+        },
+        "decision": "rejected",
+        "reason": "可按设备实测自站结账，但统计为美国零售网站样本的在线销售，不能推本店转化；与本期仓库截单无关。"
+      },
+      {
+        "region": "mexico",
+        "title": "美客多半托管招商绿通",
+        "published_at": "2026-12-02",
+        "source_url": "https://www.cifnews.com/article/190456",
+        "score": {
+          "relevance": 29,
+          "money_impact": 23,
+          "concrete_evidence": 12,
+          "hook_potential": 8,
+          "timeliness": 10,
+          "total": 82
+        },
+        "decision": "rejected",
+        "reason": "拉美招商报道有资质范围，但平台一手入口和期限未核全；有兴趣仅核自己邀请或正式招商口径，不作保证入驻。"
+      },
+      {
+        "region": "other",
+        "title": "马士基南部非洲及印度洋部分航线单证费修订",
+        "published_at": "2026-12-01",
+        "source_url": "https://www.maersk.com/news/articles/2026/12/01/sai-customer-advisory-vas-surcharge-increase-effective-1-jan-2027",
+        "score": {
+          "relevance": 18,
+          "money_impact": 22,
+          "concrete_evidence": 15,
+          "hook_potential": 7,
+          "timeliness": 10,
+          "total": 72
+        },
+        "decision": "rejected",
+        "reason": "今天可按公告局部范围核进口或出口单证报价，非中国直发美国普遍费用，不扩写成全球或本期服务。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "校验结构，正式发布依赖当期独立三审。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "圣诞单想在25日前送到，USPS推荐日期要倒推仓库截单",
+      "what_happened": "USPS 11月30日地区官方提醒重申9月22日全国公告的圣诞推荐交寄日期；美国本土相连48州12月17日Ground Advantage、18日Priority Mail、19日Priority Mail Express。",
+      "numbers": [
+        "12月17日",
+        "12月18日",
+        "12月19日",
+        "48州",
+        "假设加急差额5美元"
+      ],
+      "effective_at": "2026-11-30提示，2026-09-22全国公告，2026-12-17/18/19为相连48州相应服务推荐交寄日期。官方未给统一时区或时刻，单票按查询和仓库当地时间。",
+      "affected_sellers": "从美国本土相连48州仓向该范围内地址寄件、用对应USPS服务并有圣诞前送达需求的自履约卖家。排除国际、偏远领地与非USPS同名档位。",
+      "money_impact": "仓库截单失算会改变是否加急。假设同票原档8美元、加急13美元，费用差5美元；实际用相同重量、尺寸、邮编、出库日和条款的书面或后台报价。",
+      "calculation": {
+        "basis": "假设仓库当地16:00承运交件，拣包及交接缓冲3小时；假设同票原档8美元、加急13美元。",
+        "formula": "16:00减3小时等于13:00。13美元减8美元等于5美元。",
+        "result": "假设该仓当天13:00截单，合格加急服务示例多5美元；不含其他增量费用，不许诺到达。"
+      },
+      "action": "用USPS时效查询输入起讫5位邮编、交寄日期和时间，核所用服务预计到达。对照本店承诺与当地仓拣包、交接缓冲、最后揽收。赶得上维持；赶不上先对同票合规替代服务价差，既有单按平台流程处理，新订单才调承诺。 交寄日时改变，按确认后时点重查预计到达；相同日期和参数比价，预计赶得上且预算覆盖才考虑加急。",
+      "evidence": [
+        {
+          "title": "USPS 加州11月30日圣诞交寄提示",
+          "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130ma-no-grandma-left-behind-in-sacramento.htm",
+          "source_type": "official",
+          "published_at": "2026-11-30",
+          "checked_at": "2026-12-02T06:33:28.490115Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "Nov. 30, 2026",
+            "Lower 48 States",
+            "Dec. 17",
+            "Dec. 18",
+            "Dec. 19"
+          ],
+          "supports": "重申主干州三档建议，非全国公告重新发布。"
+        },
+        {
+          "title": "USPS 佐治亚11月30日旺季交寄提醒",
+          "url": "https://about.usps.com/newsroom/local-releases/ga/2026/1130-usps-is-prepped-to-deliver-2026-holiday-season.htm",
+          "source_type": "official",
+          "published_at": "2026-11-30",
+          "checked_at": "2026-12-02T06:33:28.490115Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "Nov. 30, 2026",
+            "December 17",
+            "December 18",
+            "December 19",
+            "ZIP Code"
+          ],
+          "supports": "再次列三档交寄建议和按ZIP及时点核单票的工具；范围以同日加州官页和国家公告的Lower 48为准。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "面单打了，货赶得上？",
+    "b": "邮局交寄日，别当截单日。"
+  },
+  "voiceover_body": "美国海外仓发圣诞单，地面包裹建议最迟12月17日交寄，先核仓库交期。\n\n这是美国邮政十一月底再次提醒的日期，适用美国本土相连四十八州、走美国邮政地面服务 Ground Advantage 的包裹。要争取圣诞节前送到，优先邮件建议最迟十八日交寄，优先特快建议最迟十九日。三档都是建议，单票要查预计到达日。\n\n今天选一笔美国仓发货的典型订单，记下仓库邮编、买家邮编、客户承诺收货日。打开美国邮政的时效查询，填两个邮编、计划交寄日期和时间，记下你用的服务显示的预计送达日。\n\n再核仓库排班和揽收确认。交寄时点有变化，就用确认后的时间重查。确认能交件的时刻，再减拣包和交接缓冲。假设仓库当地下午四点交件，拣包加缓冲要三小时，那批订单就先按下午一点截单，前提是仓库确认能交件。\n\n原档预计能赶上，仓库也接得住，先别升级。原档赶不上，先用同一票的重量、尺寸和邮编查加急时效和价差。假设八美元变十三美元，其他费用不变，这单贡献少五美元。预计赶得上、预算也够再升级。加急也赶不上，或者预算不够，已接订单按平台流程处理，新订单再改页面承诺。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "官方为推荐交寄日，地面档仅指USPS Ground Advantage；推荐日期不是商家接单时刻或所有地址送达保证。",
+    "邮政页本身未标日期时区及统一时刻。记录仓库当地时区与实际交接截止；目标页以预计到达为核对点。",
+    "非相连48州、军邮、国际或平台固定履约服务按各自规则另核。既有买家承诺不能通过只改商品页面处理。",
+    "同票16:00、3小时得13:00，8与13差5美元，全部是假设样例，不是市场统一价格。实际核可用服务、同票尺寸重量与最新报价。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-02T06:33:28.490115Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-02T16:00:00+08:00"
+  }
+}

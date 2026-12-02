@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T08:00:03.174Z",
+  "all_ok": true,
+  "checked_count": 2,
+  "failed_count": 0,
+  "checks": [
+    {
+      "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130ma-no-grandma-left-behind-in-sacramento.htm",
+      "ok": true,
+      "matched_number": "48",
+      "matched_date": "Nov. 30, 2026",
+      "matched_markers": [
+        "Nov. 30, 2026",
+        "Lower 48 States",
+        "Dec. 17",
+        "Dec. 18",
+        "Dec. 19"
+      ]
+    },
+    {
+      "url": "https://about.usps.com/newsroom/local-releases/ga/2026/1130-usps-is-prepped-to-deliver-2026-holiday-season.htm",
+      "ok": true,
+      "matched_number": "5",
+      "matched_date": "Nov. 30, 2026",
+      "matched_markers": [
+        "Nov. 30, 2026",
+        "December 17",
+        "December 18",
+        "December 19",
+        "ZIP Code"
+      ]
+    }
+  ]
+}

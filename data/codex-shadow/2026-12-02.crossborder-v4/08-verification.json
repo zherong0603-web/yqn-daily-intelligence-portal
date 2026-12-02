@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T16:00:06+08:00",
+  "freeze": {
+    "date": "2026-12-02",
+    "version": "v7",
+    "frozen_at": "2026-12-02T14:40:41+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v7.md",
+    "reviewed_sha256": "2ce4c017a092633bb6023cf3d2bcef0f535946dbd02b819fb3af2c942fd45429",
+    "delivery_sha256": "2ce4c017a092633bb6023cf3d2bcef0f535946dbd02b819fb3af2c942fd45429",
+    "input_derivation": "v7已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-02",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 106.6,
+      "b": 107.1
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-02T06:40:44.058Z"
+  },
+  "source": {
+    "date": "2026-12-02",
+    "checked_at": "2026-12-02T06:40:46.355Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130ma-no-grandma-left-behind-in-sacramento.htm",
+        "ok": true,
+        "matched_number": "48",
+        "matched_date": "Nov. 30, 2026",
+        "matched_markers": [
+          "Nov. 30, 2026",
+          "Lower 48 States",
+          "Dec. 17",
+          "Dec. 18",
+          "Dec. 19"
+        ]
+      },
+      {
+        "url": "https://about.usps.com/newsroom/local-releases/ga/2026/1130-usps-is-prepped-to-deliver-2026-holiday-season.htm",
+        "ok": true,
+        "matched_number": "5",
+        "matched_date": "Nov. 30, 2026",
+        "matched_markers": [
+          "Nov. 30, 2026",
+          "December 17",
+          "December 18",
+          "December 19",
+          "ZIP Code"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v4.md",
+      "reviewed_file": "02-editor-cut-v4.md",
+      "review_file_sha256": "23534806b9f9d3f33898b22d474e12747f5a6bc94cb85cb6c3ab6d8793c7bb37",
+      "reviewed_file_sha256": "ed6f7e14c1cae983fc581de93fc6bc6da8b59ea4e8fd8c1920a873cc9545f4b1"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v5.md",
+      "reviewed_file": "05-final-candidate-v5.md",
+      "review_file_sha256": "801189a7ff0e7926c96c97cea94a5e559355978e3995a9223ddda2d719a51ac8",
+      "reviewed_file_sha256": "9d429909fba177508dc18d8f41f6663f3cc6037477d416154ff8d353dd35d52b"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v7.md",
+      "reviewed_file": "05-final-candidate-v7.md",
+      "review_file_sha256": "7ec448390ca9234344e4c2d03e91691159356ef4fc61ee8ad1b0e063ec0e52fc",
+      "reviewed_file_sha256": "2ce4c017a092633bb6023cf3d2bcef0f535946dbd02b819fb3af2c942fd45429"
+    }
+  ],
+  "input_sha256": "06b6927ecefdb08806e2646db6f8c84ed95f07a444b3153000682fdad7a95f6a",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-02",
+  "checked_at": "2026-12-02T06:33:48.176Z",
+  "all_ok": false,
+  "checked_count": 2,
+  "failed_count": 1,
+  "checks": [
+    {
+      "url": "https://about.usps.com/newsroom/local-releases/ca/2026/1130ma-no-grandma-left-behind-in-sacramento.htm",
+      "ok": true,
+      "matched_number": "48",
+      "matched_date": "Nov. 30, 2026",
+      "matched_markers": [
+        "Nov. 30, 2026",
+        "Lower 48 States",
+        "Dec. 17",
+        "Dec. 18",
+        "Dec. 19"
+      ]
+    },
+    {
+      "url": "https://about.usps.com/newsroom/national-releases/2026/0922-usps-recommends-2026-holiday-mailing-shipping-dates.htm",
+      "ok": false,
+      "matched_number": null,
+      "matched_date": null,
+      "matched_markers": [
+        "Sept. 22, 2026",
+        "Lower 48 States",
+        "Dec. 17",
+        "Dec. 18",
+        "Dec. 19"
+      ],
+      "error": "visible source date does not match published_at",
+      "error_code": "VISIBLE_DATE_MISMATCH"
+    }
+  ]
+}
