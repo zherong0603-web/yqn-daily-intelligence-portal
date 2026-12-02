@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-02",
+  "supplement": true,
+  "idempotency_key": "supplement-black-friday-2026-12-02",
+  "target": "跨境咨询每日内容",
+  "status": "BLOCKED_PRE_SEND",
+  "failure_stage": "supplement_entry_lookup",
+  "failure_code": "EXISTING_SUPPLEMENT_ENTRY_NOT_FOUND",
+  "attempted_at": null,
+  "delivered_at": null,
+  "readback_verified": null,
+  "frozen_at": "2026-12-02T12:14:52+08:00",
+  "source_fact_review": "PASS",
+  "scope": "仓库与历史提交只找到补充稿历史回执，无可复用补充发送入口。正刊入口绑定独立的正刊日期状态和键；未调用发送。最终稿在当前会话交付。"
+}
