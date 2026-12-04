@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-04",
+  "supplement": true,
+  "idempotency_key": "supplement-black-friday-2026-12-04",
+  "target": "跨境咨询每日内容",
+  "status": "BLOCKED_PRE_SEND",
+  "failure_stage": "supplement_entry_lookup",
+  "failure_code": "EXISTING_SUPPLEMENT_ENTRY_NOT_FOUND",
+  "attempted_at": null,
+  "delivered_at": null,
+  "readback_verified": null,
+  "frozen_at": "2026-12-04T12:41:03+08:00",
+  "frozen_version": "v3",
+  "frozen_sha256": "4129b76d28651fb20001835e7eacdce30a70a43635d6aba2d50613cbdc563925",
+  "source_fact_review": "PASS",
+  "scope": "独立查验现行脚本、历史与此前回执，只确认正刊日键对应入口；补充稿没有具备独立幂等、干跑和回执核验的已授权可复用入口。本会话交付，未调用群发。"
+}
