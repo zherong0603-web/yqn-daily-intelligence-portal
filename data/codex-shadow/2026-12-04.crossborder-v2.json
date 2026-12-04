@@ -1,0 +1,209 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-04",
+  "title": "跨境早知道 V4｜12月4日",
+  "summary": "上海至洛杉矶现货指数周涨4%，上海至纽约跌3%。同一票40尺整柜到同一个仓，先核时窗，再比书面总价。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先查24小时迹象，以72小时核强备选。12条去重、5重点；社媒可见样本和局限详见同期00。"
+  },
+  "editorial": {
+    "theme": "上海发美国，洛杉矶涨、纽约跌，怎么比送仓价？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "上海发美线，同周美西涨、美东跌",
+        "published_at": "2026-12-03",
+        "source_url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 9,
+          "total": 95
+        },
+        "decision": "selected",
+        "reason": "同一周两条美线现货方向分化；今天能拿同一票货核送仓全价和可接货日，周涨跌不作本票账单。"
+      },
+      {
+        "region": "us",
+        "title": "美国 AWD 调容量基础配额的邮件窗口最后一天",
+        "published_at": "2026-12-03",
+        "source_url": "https://ppcspider.com/amazon-seller-news/amazon-awd-capacity-limits-january-7-2027-increase-request-deadline-december-4-2026/",
+        "score": {
+          "relevance": 32,
+          "money_impact": 26,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 10,
+          "total": 89
+        },
+        "decision": "rejected",
+        "reason": "只对预计超配额且账号窗口仍开放的店铺需要动作。帮助页写到12月4日，具体时间及原始发稿日未核，另按后台确认。"
+      },
+      {
+        "region": "us",
+        "title": "美国 WFS 入仓订约前核对拖车标识",
+        "published_at": "2026-12-02",
+        "source_url": "https://marketplacelearn.walmart.com/releasenotes/new-equipment-requirements-for-wfs-facility-deliveries",
+        "score": {
+          "relevance": 31,
+          "money_impact": 25,
+          "concrete_evidence": 9,
+          "hook_potential": 9,
+          "timeliness": 8,
+          "total": 82
+        },
+        "decision": "rejected",
+        "reason": "待预约的第三方承运可先核实际拖车标识。公告只限直接零售竞对标识，与本期两岸报价无关。"
+      },
+      {
+        "region": "europe",
+        "title": "马士基首班 AE2 当日计划改经苏伊士",
+        "published_at": "2026-12-03",
+        "source_url": "https://www.maersk.com/news/articles/2026/12/03/maersk-asia-pacific-market-update-december",
+        "score": {
+          "relevance": 28,
+          "money_impact": 24,
+          "concrete_evidence": 14,
+          "hook_potential": 8,
+          "timeliness": 10,
+          "total": 84
+        },
+        "decision": "rejected",
+        "reason": "今天可核具体船名航次及后段预约；12月4日是计划首载港日期，未证实际发船，且属于亚欧线。"
+      },
+      {
+        "region": "europe",
+        "title": "亚马逊欧洲费用明年调整，先测低价 SKU",
+        "published_at": "2026-12-03",
+        "source_url": "https://ecommercenews.eu/amazon-announces-new-seller-fees-in-europe/",
+        "score": {
+          "relevance": 28,
+          "money_impact": 25,
+          "concrete_evidence": 15,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 85
+        },
+        "decision": "rejected",
+        "reason": "费率比较可按站点与商品重算单件变化；多数与仓储费用生效日期不同，宜另做一题。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "独立事实、经营与内容终审实际通过，分别见同期03、04和05审校记录。",
+        "v4为正式送审稿，同一收货仓的询价可行性、缺项、两线超期及改约成本已复核。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "上海发美线，同周美西涨、美东跌",
+      "what_happened": "2026-12-03德路里更新周度现货运价评估。上海到洛杉矶较上周涨4%至6696美元，上海到纽约较上周跌3%至7405美元，均为每40尺柜。指数采用港口堆场到堆场口径。",
+      "numbers": [
+        "40尺",
+        "涨4%",
+        "跌3%",
+        "6696美元",
+        "7405美元"
+      ],
+      "effective_at": "2026-12-03为指数报告日期，原文未标注具体时刻或时区。指数没有政策生效日或统一订舱截止，2026-12-04卖家仍可核待订货的书面报价及本地窗口。",
+      "affected_sellers": "上海起运、往同一美国收货仓发标准干货40尺整柜，且能取得走洛杉矶和纽约的两种可执行方案的跨境卖家。其他起运地、拼箱、特种柜和非适用合同不能直接套指数。",
+      "money_impact": "两条航线的周度现货变动和指数水平不同。纽约指数仍为7405美元，洛杉矶为6696美元。示例同范围送仓纽约少200美元，实际费用看报价。",
+      "calculation": {
+        "basis": "假设同一票40尺柜往同一美国仓，两线均满足仓库接货时窗。洛杉矶港到港与目的港费用6500美元、内陆1100美元；纽约6900美元与500美元。",
+        "formula": "6500+1100=7600美元；6900+500=7400美元；7600−7400=200美元。",
+        "result": "假设纽约送仓总价少200美元，未含同一票关税和超期费用；只用于展示比较方法。"
+      },
+      "action": "今天用同一票货向两条路线索取同到仓范围、同币种书面报价。确认可执行的开船、预计送仓、报价有效期间和实际收仓预约，补所有缺项。只有两线均可行且同范围才比较总价。已订货查是否可改及改约或取消费用；原方案按期且更省则保持。",
+      "evidence": [
+        {
+          "title": "Drewry World Container Index周报",
+          "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry",
+          "source_type": "official",
+          "published_at": "2026-12-03",
+          "checked_at": "2026-12-04T06:33:37.006622Z",
+          "roles": [
+            "market_signal"
+          ],
+          "markers": [
+            "03 Dec 2026",
+            "$6,696 per 40ft container",
+            "$7,405 per 40ft container",
+            "Shanghai to New York fell 3%",
+            "Shanghai to Los Angeles increased 4%"
+          ],
+          "supports": "12月3日同一周两条美线的40尺柜现货指数及环比，纽约仍高于洛杉矶。"
+        },
+        {
+          "title": "Drewry路线详细评估",
+          "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+          "source_type": "official",
+          "published_at": "2026-12-03",
+          "checked_at": "2026-12-04T06:33:37.006622Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "03 Dec 2026",
+            "$6,696 per 40ft container",
+            "$7,405 per 40ft container",
+            "Shanghai to New York fell 3%",
+            "Shanghai to Los Angeles increased 4%"
+          ],
+          "supports": "同一机构的同期详细评估，逐条核数，属于同源证据。"
+        },
+        {
+          "title": "Drewry WCI方法页",
+          "url": "https://www.drewry.co.uk/logistics-executive-briefing/logistics-executive-briefing-articles/world-container-index-methodology",
+          "source_type": "official",
+          "published_at": "2025-01-01",
+          "checked_at": "2026-12-04T06:33:37.006622Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "01 Jan 2025",
+            "USD per 40ft container",
+            "container yard (CY) to container yard",
+            "intermodal (inland) transportation"
+          ],
+          "supports": "方法页写明标准干货40尺整柜的堆场到堆场范围及不含内陆运输。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "美西涨，美东跌？",
+    "b": "港到港便宜，送仓呢？"
+  },
+  "voiceover_body": "上海发美国整柜，洛杉矶海运涨，纽约跌，送仓报价怎么算？\n\n12月3日，德路里更新40尺柜现货运价指数。比上周，上海到洛杉矶涨4%，到纽约跌3%。纽约指数是7405美元，洛杉矶是6696美元。这是港口堆场到堆场的现货口径，送仓还要算内陆。\n\n今天拿同一票待订货，让货代各报一条线。箱型、货好日期和美国收货仓地址填一样。报价里把海运、目的港费用、转运或拖车分开列，再写清报价有效到哪天、哪天到仓、免费用箱和堆存期。没写清的项目先追问，别填零。\n\n假设海运加目的港费用，洛杉矶路线6500美元，纽约路线6900。送到同一个仓，洛杉矶还要1100，纽约要500。算下来是7600对7400，纽约送仓少200美元。这个差价只是假设，账上没计关税和超期费用。\n\n费用或到仓预约没确认，先补齐。只有一条能按期，就先看这条价格能不能接受。两条都赶不上，问最早能改到哪天，再算断货或改约损失。已订舱要加上取消费和改单费。原方案按期且更省，先别动。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "几项百分比都为相对前周的现货指数变化，适用上海到洛杉矶和纽约两个方向，不代表所有美西美东港口。",
+    "Drewry口径港口堆场至堆场，未含内陆；书面报价和实际合同决定单票金额。",
+    "例子里的6500、6900、1100、500和差额200美元均为假设，未计关税及超期费用，非保证送达。",
+    "报告未给统一时区或截止；订舱、目的仓预约、交货与免费期以单票确认和当地时区为准。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-04T06:33:37.006622Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-04T16:00:00+08:00"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T16:00:10+08:00",
+  "freeze": {
+    "date": "2026-12-04",
+    "version": "v4",
+    "frozen_at": "2026-12-04T14:35:27+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v4.md",
+    "reviewed_sha256": "2022f596a231f891bcce8babc95270ff020c98c7e53fa75b278cfe9211906b63",
+    "delivery_sha256": "2022f596a231f891bcce8babc95270ff020c98c7e53fa75b278cfe9211906b63",
+    "input_derivation": "v4已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-04",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 95.6,
+      "b": 96.1
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-04T06:35:34.183Z"
+  },
+  "source": {
+    "date": "2026-12-04",
+    "checked_at": "2026-12-04T06:35:39.298Z",
+    "all_ok": true,
+    "checked_count": 3,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry",
+        "ok": true,
+        "matched_number": "6696",
+        "matched_date": "03 Dec 2026",
+        "matched_markers": [
+          "03 Dec 2026",
+          "$6,696 per 40ft container",
+          "$7,405 per 40ft container",
+          "Shanghai to New York fell 3%",
+          "Shanghai to Los Angeles increased 4%"
+        ]
+      },
+      {
+        "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+        "ok": true,
+        "matched_number": "6696",
+        "matched_date": "03 Dec 2026",
+        "matched_markers": [
+          "03 Dec 2026",
+          "$6,696 per 40ft container",
+          "$7,405 per 40ft container",
+          "Shanghai to New York fell 3%",
+          "Shanghai to Los Angeles increased 4%"
+        ]
+      },
+      {
+        "url": "https://www.drewry.co.uk/logistics-executive-briefing/logistics-executive-briefing-articles/world-container-index-methodology",
+        "ok": true,
+        "matched_number": "200",
+        "matched_date": "01 Jan 2025",
+        "matched_markers": [
+          "01 Jan 2025",
+          "USD per 40ft container",
+          "container yard (CY) to container yard",
+          "intermodal (inland) transportation"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v1.md",
+      "reviewed_file": "02-editor-cut-v2.md",
+      "review_file_sha256": "a8572994ced0dac7034d330558279f426776a2f74fbfc9c375cf1fecf5280bfa",
+      "reviewed_file_sha256": "1f05bc2a0af851aa97e37c6e32ad1baea86c7695e98382d180ee0814b37b75c9"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v2.md",
+      "reviewed_file": "02-editor-cut-v3.md",
+      "review_file_sha256": "10c146f114d1518bc83b1bc7f42cc4ddf081b0d0e75949e60c7e0ebc457caf3e",
+      "reviewed_file_sha256": "53d32d24942666113976d5dc277962d505b654429d840dd9e34b931b798b6014"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v4.md",
+      "reviewed_file": "05-final-candidate-v4.md",
+      "review_file_sha256": "d2193f433b360ecc1678e2b94b652ddbe0d3f7e0636294b8ee2426e72288ac7d",
+      "reviewed_file_sha256": "2022f596a231f891bcce8babc95270ff020c98c7e53fa75b278cfe9211906b63"
+    }
+  ],
+  "input_sha256": "f4b5dc8c72aca9a57abcfeb33979b1c2d50707fbf2ced63bf7108cda69fc9453",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}

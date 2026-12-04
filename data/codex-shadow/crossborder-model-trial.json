@@ -54,10 +54,11 @@
   ],
   "missing_dates": [
     "2026-12-03",
-    "2026-12-04",
     "2026-12-05"
   ],
-  "overdue_missing_dates": [],
+  "overdue_missing_dates": [
+    "2026-12-03"
+  ],
   "entries": [
     {
       "date": "2026-12-01",
@@ -70,9 +71,15 @@
       "evidence": "data/codex-shadow/2026-12-02.crossborder-v4/18-model-measurement.json",
       "delivery_status": "DELIVERED",
       "terminal": true
+    },
+    {
+      "date": "2026-12-04",
+      "evidence": "data/codex-shadow/2026-12-04.crossborder-v4/18-model-measurement.json",
+      "delivery_status": "DELIVERED",
+      "terminal": true
     }
   ],
   "evaluation_ready": false,
   "evaluation": null,
-  "last_checked_at": "2026-12-02T08:00:06.758Z"
+  "last_checked_at": "2026-12-04T08:00:11.167Z"
 }

@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-04",
+  "checked_at": "2026-12-04T08:00:08.406Z",
+  "all_ok": true,
+  "checked_count": 3,
+  "failed_count": 0,
+  "checks": [
+    {
+      "url": "https://www.drewry.co.uk/maritime-research-opinion-browser/world-container-index-assessed-by-drewry",
+      "ok": true,
+      "matched_number": "6696",
+      "matched_date": "03 Dec 2026",
+      "matched_markers": [
+        "03 Dec 2026",
+        "$6,696 per 40ft container",
+        "$7,405 per 40ft container",
+        "Shanghai to New York fell 3%",
+        "Shanghai to Los Angeles increased 4%"
+      ]
+    },
+    {
+      "url": "https://www.drewry.co.uk/supply-chain-advisors/supply-chain-expertise/world-container-index-assessed-by-drewry",
+      "ok": true,
+      "matched_number": "6696",
+      "matched_date": "03 Dec 2026",
+      "matched_markers": [
+        "03 Dec 2026",
+        "$6,696 per 40ft container",
+        "$7,405 per 40ft container",
+        "Shanghai to New York fell 3%",
+        "Shanghai to Los Angeles increased 4%"
+      ]
+    },
+    {
+      "url": "https://www.drewry.co.uk/logistics-executive-briefing/logistics-executive-briefing-articles/world-container-index-methodology",
+      "ok": true,
+      "matched_number": "200",
+      "matched_date": "01 Jan 2025",
+      "matched_markers": [
+        "01 Jan 2025",
+        "USD per 40ft container",
+        "container yard (CY) to container yard",
+        "intermodal (inland) transportation"
+      ]
+    }
+  ]
+}
