@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-05",
+  "checked_at": "2026-12-05T16:00:06+08:00",
+  "freeze": {
+    "date": "2026-12-05",
+    "version": "v3",
+    "frozen_at": "2026-12-05T15:04:53+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v3.md",
+    "reviewed_sha256": "ea2e06a7ba6257b98f6acff5804a8ec7880d39fc2a643c3e4f7bfb3434f8419f",
+    "delivery_sha256": "ea2e06a7ba6257b98f6acff5804a8ec7880d39fc2a643c3e4f7bfb3434f8419f",
+    "input_derivation": "v3已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-05",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 113.1,
+      "b": 112.4
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-05T07:04:57.019Z"
+  },
+  "source": {
+    "date": "2026-12-05",
+    "checked_at": "2026-12-05T07:05:00.335Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://seller-us.tiktok.com/university/essay",
+        "ok": true,
+        "matched_number": "5000",
+        "matched_date": "12/04/2026",
+        "matched_markers": [
+          "12/04/2026",
+          "2026 December GMV Sprint",
+          "The registration period runs from December 6th",
+          "October 17th",
+          "up to $5,000 ads credit",
+          "at least $100 in incremental GMV"
+        ]
+      },
+      {
+        "url": "https://seller-us.tiktok.com/university/essay",
+        "ok": true,
+        "matched_number": null,
+        "matched_date": "12/04/2026",
+        "matched_markers": [
+          "12/04/2026",
+          "Finance > Earnings Analytics",
+          "cost of goods sold",
+          "advertising spend"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v1.md",
+      "reviewed_file": "02-editor-cut-v1.md",
+      "review_file_sha256": "aaf3064239fb84a90b1ca4e31973cdacbde0a9d0921a651cd1e112949f7976df",
+      "reviewed_file_sha256": "5c9d7181bd3f979d8b7ace10e2acdde28e23eb423b82e715f208d354a582c932"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v3.md",
+      "reviewed_file": "02-editor-cut-v3.md",
+      "review_file_sha256": "51480574242a53256aa6f82c4d746ba1e4b3314aee584332f874b2783fb59b98",
+      "reviewed_file_sha256": "d5b2338e798ac92974af4ea16d889ff98eb712a082ce06d9b59b944450ab063f"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v3.md",
+      "reviewed_file": "05-final-candidate-v3.md",
+      "review_file_sha256": "8e0f716b0a1b681a0a9be86ced3f980eedff203397fcc9e14350370608c15870",
+      "reviewed_file_sha256": "ea2e06a7ba6257b98f6acff5804a8ec7880d39fc2a643c3e4f7bfb3434f8419f"
+    }
+  ],
+  "input_sha256": "a18acf2cb95a701f9c2eacbb50b392732ba2da16e2ee28fc24dfc113513c32ac",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}

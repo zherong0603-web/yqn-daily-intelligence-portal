@@ -1,0 +1,191 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-05",
+  "title": "跨境早知道 V4｜12月5日",
+  "summary": "TikTok Shop 美区冲刺先按零券测广告预算。今天核邀请、档位、账户与成本，报名开后再按店铺卡确认。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先查24小时，再扩72小时补足14条去重候选。页面日期未标时间和时区时保留日期粒度。见同期八入口记录。"
+  },
+  "editorial": {
+    "theme": "TikTok 美区冲刺广告券，值得加预算吗？",
+    "candidate_count_researched": 14,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "TikTok Shop 美站 12 月 GMV 冲刺，广告券值不值得加预算",
+        "published_at": "2026-12-04",
+        "source_url": "https://seller-us.tiktok.com/university/essay?content_id=2786070166210347&course_type=1&from=new-and-updated&identity=1&knowledge_id=6478014016145166&learning_id=6478014016145166&role=seller",
+        "score": {
+          "relevance": 35,
+          "money_impact": 29,
+          "concrete_evidence": 15,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 98
+        },
+        "decision": "selected",
+        "reason": "活动原件12月4日更新；今天按邀请核档和原预算，先用零券情景测增投利润。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok Shop 美站直播竞拍，12 月 3 日起上架前查实物图和标题",
+        "published_at": "2026-12-02",
+        "source_url": "https://seller-us.tiktok.com/university/essay?default_language=en&knowledge_id=6110392477746958",
+        "score": {
+          "relevance": 31,
+          "money_impact": 26,
+          "concrete_evidence": 13,
+          "hook_potential": 9,
+          "timeliness": 9,
+          "total": 88
+        },
+        "decision": "rejected",
+        "reason": "今晚开播前可逐件核实物、图和标题；受众限参与竞拍，和本期增投预算分开。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok Shop 美站店铺体验分缓冲，四个单项每天最多跌 0.3 分",
+        "published_at": "2026-11-26",
+        "source_url": "https://seller-us.tiktok.com/university/essay?default_language=en&knowledge_id=7105568016090887",
+        "score": {
+          "relevance": 33,
+          "money_impact": 24,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 87
+        },
+        "decision": "rejected",
+        "reason": "12月4日起可核四个单项的下跌来源。0.3是各单项每日口径，适合另题。"
+      },
+      {
+        "region": "other",
+        "title": "Shopify 前台应用申报延期到 12 月 8 日，先查上线版本",
+        "published_at": "2026-12-03",
+        "source_url": "https://shopify.dev/changelog/blog/app-security-updates-new-protections-on-the-way",
+        "score": {
+          "relevance": 28,
+          "money_impact": 24,
+          "concrete_evidence": 12,
+          "hook_potential": 7,
+          "timeliness": 9,
+          "total": 80
+        },
+        "decision": "rejected",
+        "reason": "卖家可核应用和供应方的上线状态，主要执行者是适用的应用开发方。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok Shop 美站本地发货缓冲，12 月 5 日订单批次收口",
+        "published_at": "2026-12-01",
+        "source_url": "https://seller-us.tiktok.com/university/essay?knowledge_id=26854147802894",
+        "score": {
+          "relevance": 35,
+          "money_impact": 27,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 92
+        },
+        "decision": "rejected",
+        "reason": "11月15日正刊已讲相同分档和逐单排仓，12月1日复核也判重复。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "独立事实、经营与内容终审实际通过，分别见同期03、04和05审校记录。",
+        "v3为正式送审稿，活动正文日期、零券边际算账、库存与仓配上限已复核。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "TikTok Shop 美站 12 月 GMV 冲刺，广告券值不值得加预算",
+      "what_happened": "TikTok Shop 12月4日更新美国站12月GMV冲刺活动。获邀并符合条件商家可按活动正文日期注册；奖励按档位和排名，为广告额度。",
+      "numbers": [
+        "5000美元最高档广告券",
+        "100美元增量GMV门槛",
+        "SPS至少3.5"
+      ],
+      "effective_at": "2026-12-04更新；2026-12-06至2026-12-31 UTC活动。报名12月6日至31日，时刻和时区未标，以后台为准。",
+      "affected_sellers": "仅限TikTok Shop美国站收到明确邀请、满足年龄及活动条款和报名要求的店铺。按档位排名，期末店铺活跃与评分要求同样影响资格。",
+      "money_impact": "最高档广告额度上限5000美元，预算按券为零，避免把赛事增量GMV当利润或已获奖券。示例追加250美元广告会令该次增投预计亏50美元。",
+      "calculation": {
+        "basis": "假设相对按原预算新增净销售1000美元，扣退款且广告前增量贡献率20%，新增广告250美元，广告券0美元。",
+        "formula": "1000×20%=200美元；200−250=−50美元。",
+        "result": "新增投放的贡献在假设下为负50美元；实际用本店数据，未计固定成本及各店个别税费。"
+      },
+      "action": "今天核活动邀请、档位、SPS和广告账户绑定，进Finance > Earnings Analytics对齐店铺、时间、币种及费用口径，补自有进货和履约成本，按不加预算的情景估可归因新增净销售，奖励记零，并在库存及按时发货能力中扣原计划占用后，再决定是否小额追加。活动报名以店铺卡为准。",
+      "evidence": [
+        {
+          "title": "TikTok Shop 美国站 12 月 GMV 冲刺正文",
+          "url": "https://seller-us.tiktok.com/university/essay?content_id=2786070166210347&course_type=1&from=new-and-updated&identity=1&knowledge_id=6478014016145166&learning_id=6478014016145166&role=seller",
+          "source_type": "official",
+          "published_at": "2026-12-04",
+          "checked_at": "2026-12-05T06:44:38.316233Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "12/04/2026",
+            "2026 December GMV Sprint",
+            "The registration period runs from December 6th",
+            "October 17th",
+            "up to $5,000 ads credit",
+            "at least $100 in incremental GMV"
+          ],
+          "supports": "三档正文和脚注为活动、基准、档位及奖励的依据；自动摘要的报名起点、基准起点不同，未采用。"
+        },
+        {
+          "title": "TikTok Shop 收益分析进阶指南",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=5126819660465926",
+          "source_type": "official",
+          "published_at": "2026-12-04",
+          "checked_at": "2026-12-05T06:44:38.316233Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "12/04/2026",
+            "Finance > Earnings Analytics",
+            "cost of goods sold",
+            "advertising spend"
+          ],
+          "supports": "核今天可用的后台预算路径和可见支出；店铺功能可能不同，报告不覆盖自有进货成本，也不代替活动资格口径。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "五千广告券，敢加投？",
+    "b": "先按零券算。"
+  },
+  "voiceover_body": "TikTok 美区冲刺，广告券最高5000美元，加投费用会吃掉利润吗？\n\n先看你有没有邀请。十二月四日更新的活动正文写明，报名从十二月六日到三十一日。平台拿活动期成交额减十月十七日到十一月十一日的基准成交额。多出100美元只达到增量门槛，还要看档位排名、店铺评分和活动结束时店铺是否仍然活跃。五千是最高档上限，发的是广告额度。\n\n今天进卖家后台，先查活动邀请、档位和店铺评分，核主广告账户有没有绑对。再到财务里的收益分析，找最近一段同类商品的销售、退款、平台费、佣金和仓配费，补上自己的进货成本。把照常卖的量先留出来，单算这次多花广告真正可能多卖多少。\n\n举个假设。预计多带来1000美元净销售额，已经扣掉退款。扣货款、平台费、佣金和仓配后，广告前能留20%，就是200美元。要多投250美元，广告券先按零算，还差50美元。换你自己的数据，先算最多能承担多少增投。\n\n没有邀请，照原预算。拿到邀请也先把规则和店铺情况核准，报名以后台确认显示为准。零券还能赚钱，再查可售库存和仓库能按时发出的量。给原计划留够货和发货名额，有余量才小额试投。要靠奖券填亏损，或者仓库接不住，先不加。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "活动页AI摘要与正文报名开始和基准起点冲突，高档事实一审采用当期正文及脚注；账户有差异先核，不按摘要。",
+    "奖券上限为广告账户抵扣额度，增量GMV达100美元没有保证获奖；资格须核排名、评分、店铺及当期条款。",
+    "活动和基准日期为UTC；报名未标独立时区或时刻。",
+    "预计经营贡献是对保持原预算的对照测算，非平台历史窗口的资格GMV。1000/20%/250/50均是假设。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-05T06:44:38.316233Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-05T16:00:00+08:00"
+  }
+}
