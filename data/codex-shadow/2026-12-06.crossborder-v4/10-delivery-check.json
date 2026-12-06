@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T16:00:07+08:00",
+  "readback_window_start": "2026-12-06T16:00:02.417000+08:00",
+  "readback_window_end": "2026-12-06T16:02:06.298000+08:00",
+  "complete": true,
+  "has_more": false,
+  "unique_title_matches": 1,
+  "candidate_rows": 5,
+  "body_paragraphs_matched": 6,
+  "body_paragraphs_total": 6,
+  "delivery_units_matched": 34,
+  "delivery_units_total": 34,
+  "strict_delivery_units_matched": 30,
+  "candidate_ordinal_adjustments": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "all_ok": true,
+  "theme": true,
+  "action_window": true,
+  "order_ledger": true,
+  "hook_a": true,
+  "hook_b": true,
+  "source": true,
+  "candidate_reasons": true,
+  "full_delivery_text": true
+}

@@ -1,0 +1,189 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-06",
+  "title": "跨境早知道 V4｜12月6日",
+  "summary": "亚马逊美站第三方检测验证可并行询价。先核旧报告能否验证，再用同一标准比新检测的实际费用和完成日。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先查24小时线索，再扩至72小时核12月4日行业跟进。12月3日Amazon原公告作规则依据。共12条去重；八入口限制归同期00。"
+  },
+  "editorial": {
+    "theme": "亚马逊要验证，手里有报告还要花钱重测吗？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "亚马逊美站 TIC 多家报价，先区分旧报告验证与新检测",
+        "published_at": "2026-12-03",
+        "source_url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96",
+        "score": {
+          "relevance": 33,
+          "money_impact": 27,
+          "concrete_evidence": 14,
+          "hook_potential": 9,
+          "timeliness": 9,
+          "total": 92
+        },
+        "decision": "selected",
+        "reason": "美国站受影响商品今天可并行找机构报价，并用实际任务期限核进度。旧报告验证与新检测分开比。"
+      },
+      {
+        "region": "us",
+        "title": "亚马逊美国站仓储分销条款澄清",
+        "published_at": "2026-12-05",
+        "source_url": "https://blog.sellermagnet.com/post/amazon-warehousing-distribution-policy-update-2026/en",
+        "score": {
+          "relevance": 31,
+          "money_impact": 25,
+          "concrete_evidence": 7,
+          "hook_potential": 7,
+          "timeliness": 9,
+          "total": 79
+        },
+        "decision": "rejected",
+        "reason": "可以核下一批货的仓储服务和进口责任。现有材料未证明费率上调，不跟检测费用混讲。"
+      },
+      {
+        "region": "us",
+        "title": "亚马逊美站自配送退货标签",
+        "published_at": "2026-12-05",
+        "source_url": "https://amazonbrandguide.com/issues/2026-12-05/",
+        "score": {
+          "relevance": 32,
+          "money_impact": 24,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 86
+        },
+        "decision": "rejected",
+        "reason": "卖家可先核退货处理队列。规则首次发布与历史标签政策仍需核清，留作独立专题。"
+      },
+      {
+        "region": "us",
+        "title": "DHL Express 美国国际节日件交运建议",
+        "published_at": "2026-12-04",
+        "source_url": "https://www.dhl.com/discover/en-us/small-business-advice/business-innovation-trends/peak-season/peak-season-what-your-business-can-expect",
+        "score": {
+          "relevance": 29,
+          "money_impact": 22,
+          "concrete_evidence": 13,
+          "hook_potential": 7,
+          "timeliness": 9,
+          "total": 80
+        },
+        "decision": "rejected",
+        "reason": "可按发货地和目的地询实际交运时段，与近期圣诞截单议题近似，不把建议日期当送达承诺。"
+      },
+      {
+        "region": "mexico",
+        "title": "德迅美国至墨西哥边境网络扩仓",
+        "published_at": "2026-12-03",
+        "source_url": "https://newsroom.kuehne-nagel.com/kuehnenagel-strengthens-us-mexico-cross-border-network-with-expanded-capacity/",
+        "score": {
+          "relevance": 23,
+          "money_impact": 18,
+          "concrete_evidence": 13,
+          "hook_potential": 7,
+          "timeliness": 8,
+          "total": 69
+        },
+        "decision": "rejected",
+        "reason": "新增面积可核，适用批次可另询价。卖家实际可用仓位、交付和费率未披露。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "候选版，仅用于结构与来源验证。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "亚马逊美站 TIC 多家报价，先区分旧报告验证与新检测",
+      "what_happened": "亚马逊美国站2026-12-03启用多家第三方测试、检验与认证报价。原机构复核自家既有报告免费，验证一份第三方旧报告最高200美元；不限定新检测报价。",
+      "numbers": [
+        "200美元单份旧报告验证上限",
+        "30天报价最少有效期",
+        "2工作日分项报价或补件",
+        "5工作日文档验证"
+      ],
+      "effective_at": "2026-12-03发布并启用。未标生效时刻和时区，各商品按账户状况显示的原任务期限。2026-12-06仍可询价及确认资格。",
+      "affected_sellers": "亚马逊美国卖家后台收到第三方测试、检验、认证核验任务的相应商品。当前窗口以每个ASIN后台要求为准。",
+      "money_impact": "单份第三方已有报告验证最高200美元；原机构复核自己的旧报告不收费。示例新测报价280和300美元，差20美元。",
+      "calculation": {
+        "basis": "假设同型号、同标准、范围和样品数相同，两家均可按期。A检测220美元寄样80，B检测260美元寄样20。",
+        "formula": "220+80=300美元；260+20=280美元；300−280=20美元。",
+        "result": "假设B总额少20美元，未计另补测试、税费和延期损失，实际按书面明细及期限。"
+      },
+      "action": "账户状况选择要求验证的商品并核要求和期限；旧报告覆盖且机构书面认可，走已有报告验证。必要时同清单并行询新测，在Service Hub之Bid History查回复，比写明的费用和进度。均不及期联系平台，保留在办并按原期限。",
+      "evidence": [
+        {
+          "title": "Amazon 美国卖家平台官方多机构报价公告",
+          "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96",
+          "source_type": "official",
+          "published_at": "2026-12-03",
+          "checked_at": "2026-12-06T06:45:06.493101Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "Effective December 3, 2026",
+            "Bid and Quote",
+            "maximum of $200",
+            "at least 30 days",
+            "Bid History",
+            "within five business days"
+          ],
+          "supports": "主帖日期来自可读的发帖时间标签，正文另注明生效；涵盖适用对象、两种报告收费情况及后台入口。"
+        },
+        {
+          "title": "Amazon Brand Guide 12 月 4 日行业跟进",
+          "url": "https://amazonbrandguide.com/issues/2026-12-04/",
+          "source_type": "media",
+          "published_at": "2026-12-04",
+          "checked_at": "2026-12-06T06:45:06.493101Z",
+          "roles": [
+            "market_signal"
+          ],
+          "markers": [
+            "December 4, 2026",
+            "TIC",
+            "$200"
+          ],
+          "supports": "当期行业关注线索。平台适用条件、费用和窗口均以 Amazon 公告为准。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "旧报告，还要重测？",
+    "b": "验别家旧报告，一份多少？"
+  },
+  "voiceover_body": "亚马逊美国站这笔验证账，别家出的旧报告，单份费用最高200美元。\n\n十二月三日起，要做第三方检测验证的商品，可以在账户状况里同时找多家机构报价。有旧报告，先问原机构能不能用同一份。平台说，原机构复核自家旧报告不收费。这笔是验证费，新检测单独报价。\n\n今天进账户状况，先挑一条被要求验证的商品。抄下型号、平台要求的标准和提交截止。把报告上的型号、覆盖规格和标准逐项对上。机构书面确认报告能用，就走验证。确认有缺项，再问要补测什么。需要新测的，用同一份清单询两家，到服务中心的报价历史看回复。\n\n假设两家做同样的检测，第一家报220美元，样品寄送要80。第二家报260，寄送20。都来得及的话，合计280美元的第二家还能省20。样品费和寄送费要看清哪项已含，别加两遍。\n\n最后核时间。把寄样、补资料、机构提交和平台处理的时间都留出来。两家都赶不上，马上联系平台确认可提交的选项。在办的先保留，原截止照走。后台没提示这条商品要验证，先不用发新单。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "200美元仅为第三方验证单份已有报告的最高收费，新检测另询价。",
+    "正式完成条件仍看ASIN任务和平台接受，报价不是验收。",
+    "生效时刻、时区和统一操作截止均未公布。现有任务期限不能由询价改变。",
+    "220/80和260/20均为假设，不构成行情或实际费用。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-06T06:45:06.493101Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-06T16:00:00+08:00"
+  }
+}

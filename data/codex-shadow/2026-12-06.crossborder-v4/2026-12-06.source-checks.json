@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T08:00:03.065Z",
+  "all_ok": true,
+  "checked_count": 2,
+  "failed_count": 0,
+  "checks": [
+    {
+      "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96",
+      "ok": true,
+      "matched_number": "200",
+      "matched_date": "December 3, 2026",
+      "matched_markers": [
+        "Effective December 3, 2026",
+        "Bid and Quote",
+        "maximum of $200",
+        "at least 30 days",
+        "Bid History",
+        "within five business days"
+      ]
+    },
+    {
+      "url": "https://amazonbrandguide.com/issues/2026-12-04/",
+      "ok": true,
+      "matched_number": "200",
+      "matched_date": "December 4, 2026",
+      "matched_markers": [
+        "December 4, 2026",
+        "TIC",
+        "$200"
+      ]
+    }
+  ]
+}

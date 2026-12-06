@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T16:00:07+08:00",
+  "freeze": {
+    "date": "2026-12-06",
+    "version": "v4",
+    "frozen_at": "2026-12-06T14:48:04+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v4.md",
+    "reviewed_sha256": "ab5267207da0059b18db73b54e391b9e4703fd56150e645150bd67bdfe443f06",
+    "delivery_sha256": "ab5267207da0059b18db73b54e391b9e4703fd56150e645150bd67bdfe443f06",
+    "input_derivation": "v4已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-06",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 99.6,
+      "b": 100.3
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-06T06:48:08.400Z"
+  },
+  "source": {
+    "date": "2026-12-06",
+    "checked_at": "2026-12-06T06:48:11.139Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96",
+        "ok": true,
+        "matched_number": "200",
+        "matched_date": "December 3, 2026",
+        "matched_markers": [
+          "Effective December 3, 2026",
+          "Bid and Quote",
+          "maximum of $200",
+          "at least 30 days",
+          "Bid History",
+          "within five business days"
+        ]
+      },
+      {
+        "url": "https://amazonbrandguide.com/issues/2026-12-04/",
+        "ok": true,
+        "matched_number": "200",
+        "matched_date": "December 4, 2026",
+        "matched_markers": [
+          "December 4, 2026",
+          "TIC",
+          "$200"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v1.md",
+      "reviewed_file": "02-editor-cut-v1.md",
+      "review_file_sha256": "05db63cf67dec7660275e99eebccfd6f268a01b81f108c5d75810c39567dd417",
+      "reviewed_file_sha256": "51fda4dfc25c703d3413bbdf7a290c8046a408065c16f7e2f964e73b2977f4e5"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v2.md",
+      "reviewed_file": "02-editor-cut-v3.md",
+      "review_file_sha256": "387f88fb9bff2c2a82dbd5406adcea39172fd89c5197030bd4f111e6c91f90fb",
+      "reviewed_file_sha256": "80ba705f234cbd3eeb18a5eea1a342c6972531bb8ba50568f293587ee2649020"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v4.md",
+      "reviewed_file": "05-final-candidate-v4.md",
+      "review_file_sha256": "4390a110d9728925e45a4b0d5f60498a7a9220055c85cc52c284c7a4d9278af0",
+      "reviewed_file_sha256": "ab5267207da0059b18db73b54e391b9e4703fd56150e645150bd67bdfe443f06"
+    }
+  ],
+  "input_sha256": "544873dde14a347da80f456bfde508d31e0b0cb74206e3cd0ce64310ec9aa557",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}
