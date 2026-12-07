@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "checked_at": "2026-12-07T16:00:05+08:00",
+  "freeze": {
+    "date": "2026-12-07",
+    "version": "v5",
+    "frozen_at": "2026-12-07T14:44:13+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v5.md",
+    "reviewed_sha256": "72734b732a9abb8acc4d686338776bbaf82189977963c7c54b41c2c0ddb2b3b0",
+    "delivery_sha256": "72734b732a9abb8acc4d686338776bbaf82189977963c7c54b41c2c0ddb2b3b0",
+    "input_derivation": "v5已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-07",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 100.7,
+      "b": 100.7
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-07T06:44:16.610Z"
+  },
+  "source": {
+    "date": "2026-12-07",
+    "checked_at": "2026-12-07T06:44:22.447Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20650.htm",
+        "ok": true,
+        "matched_number": "2500",
+        "matched_date": "October 8, 2026",
+        "matched_markers": [
+          "October 8, 2026",
+          "December 7, 2026",
+          "USCBP-2026-0298",
+          "$2,500 or less",
+          "upon or prior to the date of importation"
+        ]
+      },
+      {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
+        "ok": true,
+        "matched_number": "2500",
+        "matched_date": "October 22, 2026",
+        "matched_markers": [
+          "October 22, 2026",
+          "September 22, 2026",
+          "entry type 13"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v5.md",
+      "reviewed_file": "02-editor-cut-v5.md",
+      "review_file_sha256": "e337a2b40cbda54f8c64aad29955f535f6503db8d28fd25878904d4966dea25d",
+      "reviewed_file_sha256": "19049f2d97812c7a6c7b798bb1b4155034cfe5cceae17fc2a26ae4a5c4d89928"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v5.md",
+      "reviewed_file": "02-editor-cut-v5.md",
+      "review_file_sha256": "d2b6d6c04c72b34e36f21a2c8b0bee478adeed958f981b52e184149ec9bbe1ec",
+      "reviewed_file_sha256": "19049f2d97812c7a6c7b798bb1b4155034cfe5cceae17fc2a26ae4a5c4d89928"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v5.md",
+      "reviewed_file": "05-final-candidate-v5.md",
+      "review_file_sha256": "5013fdd0c4fce540c98a197aac9d5acee8958ee3b9575f21d3194150e47b4ae8",
+      "reviewed_file_sha256": "72734b732a9abb8acc4d686338776bbaf82189977963c7c54b41c2c0ddb2b3b0"
+    }
+  ],
+  "input_sha256": "afef2471d80334afdd12707346d7e129025af5ff7218f9c6b0e4a6885effd180",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}

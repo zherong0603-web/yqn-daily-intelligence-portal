@@ -1,0 +1,190 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-07",
+  "title": "跨境早知道 V4｜12月7日",
+  "summary": "美国低值货简易申报提案到了征求意见截止日。用一票现有订单核报关资料交接，实际申报继续按适用现行流程。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先查24小时，再扩至72小时。FederalRegister.gov 12月7日当日显示征求意见截止，绝对刊发日期按GPO正文。本期主信号是已到原件明确列出的期限。八入口限制见同期00。"
+  },
+  "editorial": {
+    "theme": "美国低值包裹，申报资料能不能提前交齐？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "美国低值货申报提案征求意见截止，先核一票申报交接",
+        "published_at": "2026-10-08",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20650.htm",
+        "score": {
+          "relevance": 34,
+          "money_impact": 27,
+          "concrete_evidence": 13,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 93
+        },
+        "decision": "selected",
+        "reason": "原公告列明 12 月 7 日意见收到期限。卖家今天能拿现有订单核报关资料和交接时间。"
+      },
+      {
+        "region": "us",
+        "title": "美国提高境外登记进口商要求（临时最终规则）",
+        "published_at": "2026-11-06",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-06/html/2026-22735.htm",
+        "score": {
+          "relevance": 31,
+          "money_impact": 27,
+          "concrete_evidence": 10,
+          "hook_potential": 8,
+          "timeliness": 8,
+          "total": 84
+        },
+        "decision": "rejected",
+        "reason": "11 月 6 日发布临时最终规则并征求意见，2027 年 1 月 5 日生效。12 月 4 日有行业跟进。跨年首票可先核进口商身份和报关行接受条件，专题另做。"
+      },
+      {
+        "region": "us",
+        "title": "美国国际贸易委员会公布中国皮卡货箱盖产业损害认定",
+        "published_at": "2026-12-07",
+        "source_url": "https://public-inspection.federalregister.gov/2026-24773.pdf",
+        "score": {
+          "relevance": 23,
+          "money_impact": 24,
+          "concrete_evidence": 12,
+          "hook_potential": 8,
+          "timeliness": 9,
+          "total": 76
+        },
+        "decision": "rejected",
+        "reason": "原文件 12 月 4 日预公开，标注 12 月 7 日刊登。仅涉及从中国进口特定皮卡货箱盖。"
+      },
+      {
+        "region": "us",
+        "title": "美国澄清多晶硅进口税号和适用条件",
+        "published_at": "2026-12-07",
+        "source_url": "https://public-inspection.federalregister.gov/2026-24712.pdf",
+        "score": {
+          "relevance": 22,
+          "money_impact": 23,
+          "concrete_evidence": 13,
+          "hook_potential": 7,
+          "timeliness": 9,
+          "total": 74
+        },
+        "decision": "rejected",
+        "reason": "原文件标注 12 月 7 日刊登，所涉规则按美东 12 月 4 日 00:01 起适用。普通消费品卖家相关性低。"
+      },
+      {
+        "region": "europe",
+        "title": "欧盟对中国原产特定轻量热敏纸征收反补贴税",
+        "published_at": "2026-12-04",
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202602656",
+        "score": {
+          "relevance": 20,
+          "money_impact": 23,
+          "concrete_evidence": 14,
+          "hook_potential": 7,
+          "timeliness": 9,
+          "total": 73
+        },
+        "decision": "rejected",
+        "reason": "仅涉及进口到欧盟的中国原产特定轻量热敏纸，按尺寸、克重和原产地核范围。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "独立事实、经营与内容终审实际通过，分别见同期03、04和05审校记录。",
+        "v5为正式送审稿，意见截止、适用范围、费用和行动窗口已复核。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "美国低值货申报提案征求意见截止，先核一票申报交接",
+      "what_happened": "CBP低值货物提案意见须最迟2026-12-07收到。适用的2500美元及以下货物拟改Type 11电子申报且于进口当天或之前提交。合格邮递货另拟将电子Type 13纳入规定；自愿试点已启动。",
+      "numbers": [
+        "2500美元适用范围上限",
+        "12月7日意见收到期限",
+        "假设晚2小时",
+        "假设每周250美元增量"
+      ],
+      "effective_at": "2026-10-08刊登；2026-12-07为意见收到截止，原件未列钟点和时区，无正式生效日期。是否可提交以页面实时状态为准。",
+      "affected_sellers": "向美国发货、实际使用适用简易申报渠道的卖家、承运商和申报方。非所有低值货；逐票核适用类别、路径和现行要求。",
+      "money_impact": "当前无提案新增账单。假设新增数据处理费每票0.50美元、每周500票，情景费每周250美元。",
+      "calculation": {
+        "basis": "假设同一时区报关行提案情景收资料14:00，仓库资料齐16:00。假设单票多0.50美元、周500票。",
+        "formula": "16:00减14:00晚2小时；0.50美元乘500票为250美元。",
+        "result": "演练显示晚2小时，预算情景增加250美元每周；非官方报价，也未计其他费用及税。"
+      },
+      "action": "今天拿一个既有批次，请承运商或报关行核目前申报类型、提交方与资料字段，对照假设新流程所需的书面交接时点。资料与时间先准备，实际继续现行。需要提交意见先核门户可提交、按案号及真实脱敏例子，不含客户和商业敏感数据。",
+      "evidence": [
+        {
+          "title": "美国联邦公报 CBP 低值货物提案（GPO）",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20650.htm",
+          "source_type": "official",
+          "published_at": "2026-10-08",
+          "checked_at": "2026-12-07T06:39:59.948363Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "October 8, 2026",
+            "December 7, 2026",
+            "USCBP-2026-0298",
+            "$2,500 or less",
+            "upon or prior to the date of importation"
+          ],
+          "supports": "刊登日是10月8日。当期信号来自原文列明的12月7日意见期限；文件属于提案。"
+        },
+        {
+          "title": "美国联邦公报邮递电子简易申报试点调整（GPO）",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-22/html/2026-21570.htm",
+          "source_type": "official",
+          "published_at": "2026-10-22",
+          "checked_at": "2026-12-07T06:39:59.948363Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "October 22, 2026",
+            "September 22, 2026",
+            "entry type 13"
+          ],
+          "supports": "该公告确认自愿试点于9月22日启动，与本期提案的正式规则安排分开。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "货快到了，资料齐吗？",
+    "b": "简易申报，能提前吗？"
+  },
+  "voiceover_body": "美国简易申报拟提前，12月7日意见截止，先查发货资料。\n\n对适用的2500美元及以下货物，美国海关拟把一类简易申报移到进口当天或之前，改用电子申报。邮递货的电子简易申报已有自愿试点，提案拟把适用货件纳入规则。提案还在征求意见，今天照现行要求发货。\n\n拿最近发的一票，找承运商和报关行确认。先问现在用什么申报类型、谁提交。再把商品描述、税号、价值、原产地和预计进口日写在同一张单上。请报关行补一个时间，按这条假设流程，它最晚几点收齐资料。仓库也填自己几点能交。两个时间用同一个时区，比一下哪个先到。\n\n假设报关行当地下午两点收资料，仓库下午四点才填齐，那就晚两小时。先把缺的字段和负责人找出来。再问有没有额外的数据处理费。比如假设每票多五毛美元，一周五百票，就是250美元。这只算演练，实际看书面报价。\n\n有实单能说明提前申报会卡在哪，可在意见入口开放时按案号提交。别贴客户资料。原流程能提前给齐，或者你这票走其他申报类型，先别改路线和报价。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "2026-12-07是意见收到期限，原件未给钟点和时区。按门户实时状态操作。",
+    "试点和拟纳入正式规则分开。使用现行申报和口径，不据提案调税。",
+    "演练的时点、票数、费用皆是假设，不是法定收单时点或现行费用。",
+    "留言可公开，示例须脱敏且移除客户与商业敏感资料。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-07T06:39:59.948363Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-07T16:00:00+08:00"
+  }
+}
