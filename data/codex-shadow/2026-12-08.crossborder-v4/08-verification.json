@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T16:00:22+08:00",
+  "freeze": {
+    "date": "2026-12-08",
+    "version": "v7",
+    "frozen_at": "2026-12-08T14:38:59+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v7.md",
+    "reviewed_sha256": "09976fc5407043661a85fdbf8280105c4aa1976571d4909ec770a63b035286e6",
+    "delivery_sha256": "09976fc5407043661a85fdbf8280105c4aa1976571d4909ec770a63b035286e6",
+    "input_derivation": "v7已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-08",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 111.5,
+      "b": 111.7
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-08T06:39:27.987Z"
+  },
+  "source": {
+    "date": "2026-12-08",
+    "checked_at": "2026-12-08T06:39:34.217Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store",
+        "ok": true,
+        "matched_number": "3",
+        "matched_date": "November 19, 2026",
+        "matched_markers": [
+          "November 19, 2026",
+          "December 8, 2026",
+          "January 1, 2027",
+          "Existing app versions keep working",
+          "allowed_sources"
+        ]
+      },
+      {
+        "url": "https://shopify.dev/changelog/blog/app-security-updates-new-protections-on-the-way",
+        "ok": true,
+        "matched_number": "60",
+        "matched_date": "December 3, 2026",
+        "matched_markers": [
+          "December 3, 2026",
+          "December 8, 2026",
+          "January 1, 2027",
+          "network access declaration"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v7.md",
+      "reviewed_file": "02-editor-cut-v7.md",
+      "review_file_sha256": "19cffa31f06dbacecc742442756d972a52423f1b163e0eb91385dbe25c66de63",
+      "reviewed_file_sha256": "af12f9d55b676b89637bc6ed0371d7d367a8082e2c3d12d440017f91feb16828"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v7.md",
+      "reviewed_file": "02-editor-cut-v7.md",
+      "review_file_sha256": "9e71ab618b98ddd3d66b751758c8169a948f45c8d27969799f5d4edcb1f7c6ca",
+      "reviewed_file_sha256": "af12f9d55b676b89637bc6ed0371d7d367a8082e2c3d12d440017f91feb16828"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v7.md",
+      "reviewed_file": "05-final-candidate-v7.md",
+      "review_file_sha256": "ef074a1723fb3b75267522032ec954de30211a246ec7e55761f0ee20815d965e",
+      "reviewed_file_sha256": "09976fc5407043661a85fdbf8280105c4aa1976571d4909ec770a63b035286e6"
+    }
+  ],
+  "input_sha256": "e28d8e1d8596a53b2cfe8df2c4d35255953620564e09d7fb947b1fc728da60ae",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}

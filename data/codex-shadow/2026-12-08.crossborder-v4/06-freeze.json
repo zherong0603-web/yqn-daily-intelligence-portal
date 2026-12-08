@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-08",
+  "version": "v7",
+  "frozen_at": "2026-12-08T14:38:59+08:00",
+  "on_time": true,
+  "reviewed_version": "05-final-candidate-v7.md",
+  "reviewed_sha256": "09976fc5407043661a85fdbf8280105c4aa1976571d4909ec770a63b035286e6",
+  "delivery_sha256": "09976fc5407043661a85fdbf8280105c4aa1976571d4909ec770a63b035286e6",
+  "input_derivation": "v7已审输入，仅更新审核通过记录说明。"
+}

@@ -1,0 +1,188 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-08",
+  "title": "跨境早知道 V4｜12月8日",
+  "summary": "Shopify 前台应用网络访问声明进入执法节点。先查一款关键应用的新版本、新装路径和计划日期。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先看24小时，再扩72小时。11月19日原件的12月8日生效项是当期节点，12月3日官方再次确认。此前仅列候选，今日详细解释实际动作。"
+  },
+  "editorial": {
+    "theme": "Shopify 旧店插件还能用，新店为什么可能装不上？",
+    "candidate_count_researched": 12,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "Shopify前台应用网络访问声明今日进入部署限制",
+        "published_at": "2026-11-19",
+        "source_url": "https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store",
+        "score": {
+          "relevance": 33,
+          "money_impact": 27,
+          "concrete_evidence": 13,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 92
+        },
+        "decision": "selected",
+        "reason": "12 月 8 日进入正式检查。卖家今天能核关键插件状态、开发者交付日和新店测试。"
+      },
+      {
+        "region": "us",
+        "title": "亚马逊美国站自配送退货的预付面单",
+        "published_at": "2026-10-19",
+        "source_url": "https://ppc.land/amazon-forces-prepaid-return-labels-on-us-seller-orders-from-december-18/",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 14,
+          "hook_potential": 9,
+          "timeliness": 3,
+          "total": 88
+        },
+        "decision": "rejected",
+        "reason": "10 月已有报道，12 月 18 日起有新动作。今天能提前核面单来源，临近生效再做。"
+      },
+      {
+        "region": "us",
+        "title": "北美紧急补货，先核中国到北美空运实价",
+        "published_at": "2026-12-01",
+        "source_url": "https://www.freightos.com/freight-resources/new-tariffs-could-spur-more-frontloading-december-1-2026-update/",
+        "score": {
+          "relevance": 33,
+          "money_impact": 27,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 5,
+          "total": 86
+        },
+        "decision": "rejected",
+        "reason": "原件空运行情日期为 12 月 1 日，指数仅用于初筛。近期已有运输比价主题。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok 美区 LIVE 拍卖佣金优惠",
+        "published_at": "2026-12-04",
+        "source_url": "https://seller-us.tiktok.com/university/essay?content_id=71885232850701&from=new-and-updated&identity=1&knowledge_id=6219480922474258&learning_id=6219480922474258&menu=feature&role=seller",
+        "score": {
+          "relevance": 28,
+          "money_impact": 25,
+          "concrete_evidence": 13,
+          "hook_potential": 8,
+          "timeliness": 4,
+          "total": 78
+        },
+        "decision": "rejected",
+        "reason": "原页 12 月 4 日更新。可按资格和成交单核对有效期及结算佣金，与应用发布无关。"
+      },
+      {
+        "region": "us",
+        "title": "亚马逊美国站 2027 佣金与履约费用发布",
+        "published_at": "2026-11-05",
+        "source_url": "https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2027",
+        "score": {
+          "relevance": 29,
+          "money_impact": 26,
+          "concrete_evidence": 13,
+          "hook_potential": 7,
+          "timeliness": 4,
+          "total": 79
+        },
+        "decision": "rejected",
+        "reason": "多数变动定于 2027 年 1 月 15 日。卖家今天可用尺寸和现行账单做年初测算，时效弱于今日生效。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "待独立审稿通过后才可冻结。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "Shopify前台应用网络访问声明今日进入部署限制",
+      "what_happened": "Shopify自12月8日拒绝适用但缺少声明的应用部署和公开应用商店提交。1月1日将下架相应公开应用并阻止新装，已有公开安装继续运行。组织外定制应用单列。",
+      "numbers": [
+        "2026年12月8日拒部署与公开应用提交",
+        "2027年1月1日下架和阻止新装节点",
+        "假设3个日历天和150美元备选预算"
+      ],
+      "effective_at": "2026-12-08起检查缺声明的应用部署及公开应用商店提交，2027-01-01起限制新安装，官方未列统一钟点及执行时区。",
+      "affected_sellers": "以美国站卖家为讲解对象。全球规则适用于使用指定前台功能的公开应用及开发者组织外定制应用。",
+      "money_impact": "平台未在这项公告发布新收费。假设备用插件首月60美元，实施3小时每小时30美元，备选预算为150美元。",
+      "calculation": {
+        "basis": "假设备用插件首月60美元，实施3小时每小时30美元。新店2027-01-02上线，备用配置需2天，验收1天。",
+        "formula": "60美元＋3×30美元＝150美元。1月2日倒推配置与验收共3个日历天。",
+        "result": "备选预算150美元，假设最晚2026-12-30开始，另计节假日和返工。"
+      },
+      "action": "今天从设置、应用、应用详情、安全核一款关键前台应用，缺失或状态不清请开发者核。要求提供应用版本、预计发布与新店测试记录。保留现网，按同一用例在测试店核验。",
+      "evidence": [
+        {
+          "title": "Shopify 开发者更新原公告",
+          "url": "https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store",
+          "source_type": "official",
+          "published_at": "2026-11-19",
+          "checked_at": "2026-12-08T06:36:32.974Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "November 19, 2026",
+            "December 8, 2026",
+            "January 1, 2027",
+            "Existing app versions keep working",
+            "allowed_sources"
+          ],
+          "supports": "原公告列12月8日拒缺声明的应用部署和公开应用提交。1月1日起缺声明的适用公开应用下架并阻止新安装，已有公开安装继续运行。12月8日是当期正式节点。"
+        },
+        {
+          "title": "Shopify 12月3日开发者更新确认日期",
+          "url": "https://shopify.dev/changelog/blog/app-security-updates-new-protections-on-the-way",
+          "source_type": "official",
+          "published_at": "2026-12-03",
+          "checked_at": "2026-12-08T06:36:32.974Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "December 3, 2026",
+            "December 8, 2026",
+            "January 1, 2027",
+            "network access declaration"
+          ],
+          "supports": "官方再次确认首个节点从12月1日改到12月8日。两次公告未列统一时区与钟点。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "旧店能用，新店呢？",
+    "b": "缺声明，发不了新版？"
+  },
+  "voiceover_body": "美国 Shopify 店，12月8日规则调整，缺声明卡新版，有上线风险。\n\nShopify 要求部分在店铺前台跑的应用，申报会连哪些外部服务器。适用的公开应用，以及装到开发者组织外店铺的定制应用，缺声明就发不了新版。适用的公开应用缺了声明，也交不了应用商店审核。就这项声明来说，装好的公开应用继续用。到了1月1日，仍缺声明的适用公开应用会下架，新店就装不上这款。\n\n今天打开店铺后台，点设置、应用。挑一个新店要用的插件，点进去找安全栏里开发者申报的网络来源。显示缺失，就问开发者两件事。合规版本哪天能发布？我的新店能不能装？请他回版本号和测试记录。查不到状态，也找他确认。\n\n别拆线上正在用的插件。去测试店跑一遍你依赖的功能。比如插件负责商品搭配折扣，就挑两件参加活动的商品，加进购物车，看优惠有没有按规则出现。新店装不上，就让开发者先核原因，备选插件也走一遍同样的测试。\n\n假设新店1月2日上线，备用插件装配两天、验收一天，按同一时区的日历天倒推，最晚12月30日开始。今天先问清交付日。手里的应用正常用，近期也没有升级或新装计划，先保留现有部署。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "12月8日和1月1日是两个不同的检查节点。官方未列起算钟点及时区。",
+    "已有公开应用继续工作仅指网络访问声明规则，其他后台警告单独查。适用的组织外定制应用有组织层新装约束。",
+    "两天配置、一天验收和150美元是独立假设。未见平台统一价格或安装工期。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-08T06:36:32.974Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-08T16:00:00+08:00"
+  }
+}

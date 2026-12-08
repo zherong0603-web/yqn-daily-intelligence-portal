@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-08",
+  "checked_at": "2026-12-08T08:00:18.718Z",
+  "all_ok": true,
+  "checked_count": 2,
+  "failed_count": 0,
+  "checks": [
+    {
+      "url": "https://shopify.dev/changelog/posts/network-access-declarations-are-now-required-for-apps-that-run-on-the-online-store",
+      "ok": true,
+      "matched_number": "3",
+      "matched_date": "November 19, 2026",
+      "matched_markers": [
+        "November 19, 2026",
+        "December 8, 2026",
+        "January 1, 2027",
+        "Existing app versions keep working",
+        "allowed_sources"
+      ]
+    },
+    {
+      "url": "https://shopify.dev/changelog/blog/app-security-updates-new-protections-on-the-way",
+      "ok": true,
+      "matched_number": "60",
+      "matched_date": "December 3, 2026",
+      "matched_markers": [
+        "December 3, 2026",
+        "December 8, 2026",
+        "January 1, 2027",
+        "network access declaration"
+      ]
+    }
+  ]
+}
