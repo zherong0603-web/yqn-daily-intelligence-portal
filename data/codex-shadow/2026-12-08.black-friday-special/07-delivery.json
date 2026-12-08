@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-08",
+  "supplement": true,
+  "idempotency_key": "supplement-black-friday-2026-12-08",
+  "target": "current_chat",
+  "status": "FROZEN_READY_FOR_CURRENT_CHAT",
+  "frozen_at": "2026-12-08T02:40:30.263Z",
+  "frozen_version": "v4",
+  "frozen_sha256": "403ab9329d5827047a57c1610543564ae14b8e8be0e5d2b1b29184191e1fbd8a",
+  "attempted_at": null,
+  "delivered_at": null,
+  "archive_notes": "独立插播，终稿在本聊天交付。没有群聊发送步骤。",
+  "reviews": [
+    {
+      "role": "facts",
+      "file": "03-review-01-facts-v4.md",
+      "sha256": "d3cc9b99a0e5ba2c48cd10d6c87c17b22d790440bb2821098d46af825e5484b9",
+      "reviewed_sha256": "f3fe552fc52e0fa2915ba619b88eac07114dc8854be1cd5fe5f002cecfd226d4"
+    },
+    {
+      "role": "action",
+      "file": "04-review-02-action-v4.md",
+      "sha256": "ec9b3a26a9cd10f57b7f5b0b316fdec7d3bac579834ec4921e320b6d470001db",
+      "reviewed_sha256": "f3fe552fc52e0fa2915ba619b88eac07114dc8854be1cd5fe5f002cecfd226d4"
+    },
+    {
+      "role": "final",
+      "file": "05-review-03-final-v4.md",
+      "sha256": "256f4158d799643747c0c941881bef13289675294752e561ef76b0881b15383d",
+      "reviewed_sha256": "403ab9329d5827047a57c1610543564ae14b8e8be0e5d2b1b29184191e1fbd8a"
+    }
+  ]
+}
