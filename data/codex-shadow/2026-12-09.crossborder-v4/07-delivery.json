@@ -1,0 +1,12 @@
+{
+  "status": "DELIVERED",
+  "delivery_status": "DELIVERED",
+  "attempted_at": "2026-12-09T08:00:06.000Z",
+  "delivered_at": "2026-12-09T08:00:07.407Z",
+  "idempotency_key": "crossborder-v4-group-2026-12-09",
+  "target": "跨境咨询每日内容",
+  "date": "2026-12-09",
+  "frozen_at": "2026-12-09T14:38:49+08:00",
+  "marker_verified": true,
+  "delivery_hash_verified": true
+}

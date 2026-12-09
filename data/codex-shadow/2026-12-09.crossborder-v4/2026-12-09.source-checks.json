@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "checked_at": "2026-12-09T08:00:05.127Z",
+  "all_ok": true,
+  "checked_count": 2,
+  "failed_count": 0,
+  "checks": [
+    {
+      "url": "https://seller-us.tiktok.com/university/essay",
+      "ok": true,
+      "matched_number": "20",
+      "matched_date": "12/08/2026",
+      "matched_markers": [
+        "12/08/2026",
+        "Baby and maternity products",
+        "listing removal or account suspension"
+      ]
+    },
+    {
+      "url": "https://seller-us.tiktok.com/university/essay",
+      "ok": true,
+      "matched_number": "20",
+      "matched_date": "11/04/2026",
+      "matched_markers": [
+        "11/04/2026",
+        "Baby and Maternity Products Requirements",
+        "Product Photos with Tracking Label"
+      ]
+    }
+  ]
+}

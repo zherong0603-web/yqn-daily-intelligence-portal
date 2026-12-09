@@ -1,0 +1,185 @@
+{
+  "format_version": "v2",
+  "date": "2026-12-09",
+  "title": "跨境早知道 V4｜12月9日",
+  "summary": "TikTok 美国站更新安全指南。母婴卖家今天挑一批待上架货，把页面、标签说明、适用资料和召回记录对齐。",
+  "coverage": {
+    "searched_window_hours": 72,
+    "notes": "先搜24小时，独立事件不足10条后扩到72小时。原指南标注12月8日。入选母婴批次核对，保证金和大促另题。"
+  },
+  "editorial": {
+    "theme": "TikTok 美区卖母婴货，怎么查新批次能不能上架？",
+    "candidate_count_researched": 13,
+    "candidates": [
+      {
+        "region": "us",
+        "title": "TikTok Shop美国站母婴品上架前，同批核页面与实物",
+        "published_at": "2026-12-08",
+        "source_url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1922191596209928",
+        "score": {
+          "relevance": 34,
+          "money_impact": 28,
+          "concrete_evidence": 12,
+          "hook_potential": 9,
+          "timeliness": 10,
+          "total": 93
+        },
+        "decision": "selected",
+        "reason": "12 月 8 日品类安全指南更新。当日拿一批，运营对页面，仓库对标签，合规负责人对资料和召回，动作可直接复做。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok Shop美区跨境直邮保证金调整",
+        "published_at": "2026-12-08",
+        "source_url": "https://www.chwang.com/article/213021256241",
+        "score": {
+          "relevance": 35,
+          "money_impact": 29,
+          "concrete_evidence": 15,
+          "hook_potential": 8,
+          "timeliness": 10,
+          "total": 97
+        },
+        "decision": "rejected",
+        "reason": "金额和期限重要。公开直读平台页未取得正文，已核有日期的媒体及平台索引。待完整直读后单独做，今天先核店铺通知。"
+      },
+      {
+        "region": "us",
+        "title": "TikTok Shop美区营销总览核单款费用",
+        "published_at": "2026-12-09",
+        "source_url": "https://kolvant.com/news/tiktok-shop-news-dec-9-2026/",
+        "score": {
+          "relevance": 31,
+          "money_impact": 24,
+          "concrete_evidence": 12,
+          "hook_potential": 8,
+          "timeliness": 8,
+          "total": 83
+        },
+        "decision": "rejected",
+        "reason": "平台指南 12 月 7 日更新，媒体 12 月 9 日跟进。可查单品营销费用，与近日广告去留特辑相邻。"
+      },
+      {
+        "region": "us",
+        "title": "美国海关货物处理费核单",
+        "published_at": "2026-07-31",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-07-31/html/2026-15530.htm",
+        "score": {
+          "relevance": 32,
+          "money_impact": 24,
+          "concrete_evidence": 15,
+          "hook_potential": 8,
+          "timeliness": 3,
+          "total": 82
+        },
+        "decision": "rejected",
+        "reason": "7 月 31 日原公告，10 月 1 日已适用，未核到今天新增规则。用同一票申报和付款对账可排查差额。"
+      },
+      {
+        "region": "us",
+        "title": "美线货代周更，先核同口径到仓报价",
+        "published_at": "2026-12-08",
+        "source_url": "https://us.link-trans.com/resources/freight-market-insights/weekly-update-2026-12-08",
+        "score": {
+          "relevance": 31,
+          "money_impact": 24,
+          "concrete_evidence": 12,
+          "hook_potential": 8,
+          "timeliness": 6,
+          "total": 81
+        },
+        "decision": "rejected",
+        "reason": "12 月 8 日物流商周更汇编，底层为早几天的市场数据，近期已播比价。指数不能套用在卖家账单。"
+      }
+    ],
+    "editor_review": {
+      "status": "approved",
+      "hook_conflict": true,
+      "first_10_seconds_clear": true,
+      "single_theme": true,
+      "no_unrelated_news": true,
+      "no_number_dump": true,
+      "assumptions_labeled": true,
+      "specific_takeaway": true,
+      "notes": [
+        "待三审通过才可冻结。"
+      ]
+    }
+  },
+  "signals": [
+    {
+      "region": "us",
+      "title": "TikTok Shop美国站母婴品上架前，同批核页面与实物",
+      "what_happened": "TikTok Shop 美国站 2026-12-08 更新品类安全指南。母婴品段提醒未遵循最佳实践可能引发下架或账号暂停。所需资料按本款和卖家身份核对。",
+      "numbers": [
+        "2026年12月8日可见更新",
+        "假设100件中核实20件有缺件",
+        "假设20件×0.80美元"
+      ],
+      "effective_at": "2026-12-08 为平台指南页面更新，未见另列统一生效日期、整改截止日期、执行钟点或时区。收到工单或召回按各自要求。",
+      "affected_sellers": "TikTok Shop 美国站母婴产品卖家，尤其准备补货或上新品者，按商品和身份核适用条款。",
+      "money_impact": "假设核实20件漏装适用说明书，补件每份0.80美元，补件预算16美元，未计人工和物流。平台未公布新的统一费用。",
+      "calculation": {
+        "basis": "假设全批100件，逐件核实20件缺适用说明书，且确认可补齐，每份0.80美元。",
+        "formula": "20×0.80美元＝16美元",
+        "result": "16美元是算例中的补件费，人工、物流和库存影响另计。"
+      },
+      "action": "抽一个待上架母婴品同批实物，对商品页、箱面标签及说明、适用文件和召回。差异未核清暂停放行受影响批次，召回按通知停卖，核完且无未解决问题按原流程。",
+      "evidence": [
+        {
+          "title": "TikTok Shop 美国站品类安全指南",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=1922191596209928",
+          "source_type": "official",
+          "published_at": "2026-12-08",
+          "checked_at": "2026-12-09T06:34:52.864Z",
+          "roles": [
+            "market_signal",
+            "fact_basis"
+          ],
+          "markers": [
+            "12/08/2026",
+            "Baby and maternity products",
+            "listing removal or account suspension"
+          ],
+          "supports": "母婴品按适用条件核使用限制、组装和安全提示。违规可能导致商品移除或账号暂停。12月8日为页面更新日。"
+        },
+        {
+          "title": "TikTok Shop 美国站母婴品要求",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=5157695041914666",
+          "source_type": "official",
+          "published_at": "2026-11-04",
+          "checked_at": "2026-12-09T06:34:52.864Z",
+          "roles": [
+            "fact_basis"
+          ],
+          "markers": [
+            "11/04/2026",
+            "Baby and Maternity Products Requirements",
+            "Product Photos with Tracking Label"
+          ],
+          "supports": "准入资料因身份和商品而异。实际型号、配件和包装须与适用资料核对。"
+        }
+      ],
+      "confidence_label": "high",
+      "unverified": false
+    }
+  ],
+  "hooks": {
+    "a": "月龄写对，就能卖？",
+    "b": "换了批次，旧图还用？"
+  },
+  "voiceover_body": "TikTok 美国站12月8日更新安全指南，母婴货漏警示有下架风险。\n\n今天挑一个准备补货的母婴款。运营打开商品页，记型号、适用月龄、体重上限和警示。只填这款适用的项目。仓库抽同一批货，拍外盒、实物标签和说明书。需要组装，就把组装步骤也拍清楚。把商品页和同批实物资料放在一起，查警示和使用限制是否对得上。\n\n再找工厂确认这一批有没有换材料、改配件或改型号。按你卖的品类和身份，核平台要求的资料。型号或配置变了，请负责合规的人核旧资料能不能覆盖。再到美国消费品安全委员会的召回库搜品牌和型号，打开结果核到产品和批次。这份品类指南提醒，母婴品没做好这些安全检查，可能被下架，账号也可能被暂停。\n\n举个假设。全批一百件，查出二十件少了需要的说明书。确认能合规补齐，一件八毛美元，材料就要十六美元。人工和运费另算。查清前先暂停这批上架和出库，补齐后按本款要求复核。要是产品命中召回，立即按通知停卖。已经核对过、货和资料都没变的款，继续按现行要求做。\n\n点头像私信领取，完整海外仓操作流程和报价表明细",
+  "risk_notes": [
+    "12月8日为平台指南更新日，无统一整改截止或普遍停售。",
+    "资料按类目和主体核对，召回检索不能代替合规审核。不同批次需分开。",
+    "20×0.80美元是可补件后的假设，先查实际问题，复核合规再放行。"
+  ],
+  "unverified_claims": [],
+  "generated_at": "2026-12-09T06:34:52.864Z",
+  "publication": {
+    "target": "dingtalk_group",
+    "send_allowed": true,
+    "review_after_delivery": true,
+    "proposed_send_at": "2026-12-09T16:00:00+08:00"
+  }
+}

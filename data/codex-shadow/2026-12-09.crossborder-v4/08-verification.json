@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-09",
+  "checked_at": "2026-12-09T16:00:08+08:00",
+  "freeze": {
+    "date": "2026-12-09",
+    "version": "v4",
+    "frozen_at": "2026-12-09T14:38:49+08:00",
+    "on_time": true,
+    "reviewed_version": "05-final-candidate-v4.md",
+    "reviewed_sha256": "d98a07d69099407ba98c3d723bf8f45d20d1d510ac6507cfdfce3b5376860232",
+    "delivery_sha256": "d98a07d69099407ba98c3d723bf8f45d20d1d510ac6507cfdfce3b5376860232",
+    "input_derivation": "v4已审输入，仅更新审核通过记录说明。"
+  },
+  "build": {
+    "date": "2026-12-09",
+    "content_valid": true,
+    "send_allowed": true,
+    "target": "dingtalk_group",
+    "signal_count": 1,
+    "us_first": true,
+    "region_priority_valid": true,
+    "estimated_seconds": {
+      "a": 100,
+      "b": 100.2
+    },
+    "automated_blockers": [],
+    "checked_at": "2026-12-09T06:38:54.656Z"
+  },
+  "source": {
+    "date": "2026-12-09",
+    "checked_at": "2026-12-09T06:38:58.393Z",
+    "all_ok": true,
+    "checked_count": 2,
+    "failed_count": 0,
+    "checks": [
+      {
+        "url": "https://seller-us.tiktok.com/university/essay",
+        "ok": true,
+        "matched_number": "20",
+        "matched_date": "12/08/2026",
+        "matched_markers": [
+          "12/08/2026",
+          "Baby and maternity products",
+          "listing removal or account suspension"
+        ]
+      },
+      {
+        "url": "https://seller-us.tiktok.com/university/essay",
+        "ok": true,
+        "matched_number": "20",
+        "matched_date": "11/04/2026",
+        "matched_markers": [
+          "11/04/2026",
+          "Baby and Maternity Products Requirements",
+          "Product Photos with Tracking Label"
+        ]
+      }
+    ]
+  },
+  "dry_run": "PASS",
+  "independent_reviews": [
+    {
+      "role": "facts",
+      "status": "PASS",
+      "review_file": "03-review-01-facts-v4.md",
+      "reviewed_file": "02-editor-cut-v4.md",
+      "review_file_sha256": "ce90f1ff06c23086b38bfa88b9d752c1d664c6768f945f733cf2c7408d77bba8",
+      "reviewed_file_sha256": "ec9a95abf2de3b89b692f12f55e3e2eeeb46c9fb3aac1e4ec9ea0994f595ea03"
+    },
+    {
+      "role": "action",
+      "status": "PASS",
+      "review_file": "04-review-02-action-v4.md",
+      "reviewed_file": "02-editor-cut-v4.md",
+      "review_file_sha256": "97062422b9c9a217e7c5601b7db22c0d5f0f82d4094035b1937395bc9993b744",
+      "reviewed_file_sha256": "ec9a95abf2de3b89b692f12f55e3e2eeeb46c9fb3aac1e4ec9ea0994f595ea03"
+    },
+    {
+      "role": "copy",
+      "status": "PASS",
+      "review_file": "05-review-03-final-v4.md",
+      "reviewed_file": "05-final-candidate-v4.md",
+      "review_file_sha256": "0dc5ea86b418042bce59cad8ae52f1ac8ab7bfc6e4e497566f68904c323f7b42",
+      "reviewed_file_sha256": "d98a07d69099407ba98c3d723bf8f45d20d1d510ac6507cfdfce3b5376860232"
+    }
+  ],
+  "input_sha256": "95b6da9cd4d92874d9d45eb79b43fce6d85d5dfc29c41c909d422cdbc89787cd",
+  "delivery_status": "DELIVERED",
+  "readback_all_ok": true
+}
